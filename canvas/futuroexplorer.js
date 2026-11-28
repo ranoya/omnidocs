@@ -728,6 +728,11 @@ registermenu(210, "CANVAS", [
     { label: "ZOOM 25%", run: "setZoom(.25)" },    
 ]); 
 
+
+let getcssv = function (v) {
+    return getComputedStyle(document.documentElement).getPropertyValue(v).slice(1);
+}
+
 window.poe = function () {
   if (!exist("POE")) {
 
