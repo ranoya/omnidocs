@@ -329,7 +329,7 @@ window.futuro = function () {
     connect("Relatório Futuro", "Projeto Futuro");
     connect("Futuro", "Projeto Futuro");
     connect("Futuro", "ART/ANC/ODE");
-    
+    connect("Bibliografia", "Futuro");
     
 
     center("Futuro");
@@ -562,6 +562,13 @@ window.resetcanvas = function () {
     center("Titulo");
 }
 
+window.bibliotecacompleta = function () {
+    if (!exist("Bibliografia")) {
+        newidoc("https://www.ranoya.com/pt/canvasbiblioteka/?titulo=Construcionismo%20e%20STEAM&p=t&bg=eceef4&fg=555555&filtra=_data%20_edu", "Bibliografia", 960, 1080, -4920, 1710);
+    }
+    connect("Futuro", "Bibliografia");
+    center("Bibliografia");
+}
    
  
 highlight();
@@ -570,7 +577,7 @@ supermenubar("FUTURO DO DESIGN");
 
 registermenu(30, "DISCIPLINA", [ 
     { label: "* EMENTA PROFEDIGITAL", run: "" },
-    { label: '* BIBLIOGRAFIA', run: "bibliotecacompleta()" },
+    { label: 'BIBLIOGRAFIA', run: "bibliotecacompleta()" },
     { label: "--" },
     { label: "Lousa Compartilhada", run: "lousa()" },
     { label: "Lousa em Primeiro Plano", run: "lousa50()" },
