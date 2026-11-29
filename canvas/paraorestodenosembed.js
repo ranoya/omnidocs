@@ -2,6 +2,9 @@
 setTempTheme("tokyo night light");
 multicolor();
 inertia();
+centerControls();
+setTransparentBackground();
+
 
 polaroid("https://omnifolio.vercel.app/omnifiles/creativecomputing_1982_art2.jpeg", "Revista Creative Computing, 1982", "Creative Computing", 360, 334, 3135, 175);
 
@@ -356,14 +359,14 @@ setTimeout(function () {
 
     setPan(-10000, 0);
     setPan(0, -10000);
-    center("1960");
+    center("1980");
 
 }, 7000);
 
 window.resetcanvas = function () {
     setPan(-10000, 0);
     setPan(0, -10000);
-    center("1960");
+    center("1980");
 }
  
 setTimeout(function () {
