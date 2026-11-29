@@ -2680,3 +2680,15 @@ registermenu(600, "CANVAS", [
     { label: "* FORMAS DE PUBLICAÇÃO DE NOTEBOOKS", run: "" },
 ]);
 
+
+setTimeout(function () {
+
+    tilt();
+
+}, 30000);
+
+setTimeout(function () {
+
+    tilt();
+
+}, 60000);

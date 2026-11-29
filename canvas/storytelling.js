@@ -370,3 +370,16 @@ lockall();
 
 setZoom(.75);
 center("Logo");
+
+
+setTimeout(function () {
+
+    tilt();
+
+}, 30000);
+
+setTimeout(function () {
+
+    tilt();
+
+}, 60000);

@@ -406,3 +406,16 @@ lock("Estudo de Caso");
 lock("História das Interfaces Computacionais");
 
 center("Projeto");
+
+
+setTimeout(function () {
+
+    tilt();
+
+}, 30000);
+
+setTimeout(function () {
+
+    tilt();
+
+}, 60000);

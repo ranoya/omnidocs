@@ -501,18 +501,6 @@ document.addEventListener('keydown', function (e) {
                 }
     }
 
-    if (e.key === 'F9' || e.keyCode == 120) {
-
-                   e.cancelBubble = true;
-                    e.cancelable = true;
-                    e.stopPropagation();
-                    e.preventDefault();
-                    e.returnValue = false;
-
-                    lousa();
-
-    }
-
     if (e.key === 'F8' || e.keyCode == 119) {
 
                    e.cancelBubble = true;
@@ -523,6 +511,21 @@ document.addEventListener('keydown', function (e) {
 
                     window.togglecomputers();
 
+    }
+  
+    if (event.ctrlKey && event.key === '/') {
+            // Evita comportamentos padrão do navegador, se houver
+            e.cancelBubble = true;
+                e.cancelable = true;
+                e.stopPropagation();
+                e.preventDefault();
+                e.returnValue = false;
+        
+            if (!exist("POE")) {
+            window.poe();
+            } else {
+            remove("POE");
+            }
     }
 
 
@@ -591,38 +594,16 @@ window.poe = function () {
 }
 
 
-document.addEventListener('keydown', function (e) {
 
-            if (e.key === 'F6' || e.keyCode == 117) {
 
-                   e.cancelBubble = true;
-                    e.cancelable = true;
-                    e.stopPropagation();
-                    e.preventDefault();
-                    e.returnValue = false;
+setTimeout(function () {
 
-                if (!pintura) {
-                    pintura = true;
-                    draw();
-                } else {
-                    pintura = false;
-                    removedraw();
-                }
-            }
-  
-            if (event.ctrlKey && event.key === '/') {
-                  // Evita comportamentos padrão do navegador, se houver
-                  e.cancelBubble = true;
-                        e.cancelable = true;
-                        e.stopPropagation();
-                        e.preventDefault();
-                        e.returnValue = false;
-              
-                  if (!exist("POE")) {
-                    window.poe();
-                  } else {
-                    remove("POE");
-                  }
-            }
+    tilt();
 
-});
+}, 30000);
+
+setTimeout(function () {
+
+    tilt();
+
+}, 60000);

@@ -219,6 +219,17 @@ connect("Videotexto", "BBS");
 center("1980");
 
 
+setTimeout(function () {
+
+    tilt();
+
+}, 30000);
+
+setTimeout(function () {
+
+    tilt();
+
+}, 60000);
 
 
 

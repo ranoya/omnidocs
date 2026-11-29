@@ -434,3 +434,16 @@ lock("História das Interfaces Computacionais");
 connect("História das Interfaces Computacionais", "Mais Interfaces de Texto");
 
 center("Projeto");
+
+
+setTimeout(function () {
+
+    tilt();
+
+}, 30000);
+
+setTimeout(function () {
+
+    tilt();
+
+}, 60000);

@@ -94,3 +94,17 @@ lock("Scriba");
 
 setZoom(.75);
 center("Knuth");
+
+
+
+setTimeout(function () {
+
+    tilt();
+
+}, 30000);
+
+setTimeout(function () {
+
+    tilt();
+
+}, 60000);

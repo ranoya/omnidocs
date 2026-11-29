@@ -1325,3 +1325,17 @@ lockall();
 
 setZoom(.4);
 center("Digital Humanities");
+
+
+
+setTimeout(function () {
+
+    tilt();
+
+}, 30000);
+
+setTimeout(function () {
+
+    tilt();
+
+}, 60000);
