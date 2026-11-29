@@ -111,6 +111,15 @@ window.bibliografianarrativa = function () {
     center("Bibliografia Storytelling");
 }
 
+window.bibliografiaconstrucionismo = function () {
+    if (!exist("Bibliografia Futuro")) {
+        newidoc("https://www.ranoya.com/pt/canvasbiblioteka/?titulo=Construcionismo%20e%20STEAM&p=t&bg=eceef4&fg=555555&filtra=_data%20_edu", "Bibliografia Futuro", 660, 810, 3630, 1770);
+    }
+
+    connect("Bibliografia Futuro", "Projeto Futuro");
+    center("Bibliografia Futuro");
+}
+
 window.projetofuturo = function () {
     
     if (!exist("Futuro")) {
@@ -1895,6 +1904,7 @@ registermenu(120, "BIBLIOGRAFIAS", [
     { label: "Bibliografia de Aspectos Culturais nas Digital Humanities", run: "window.bibliografiaDHCultura()" },
     { label: "Bibliografia sobre Expressões das Digital Humanities", run: "window.bibliografiaDHExpressoes()" },
     { label: "Bibliografia de Poéticas Computacionais", run: "window.bibliografiapoetica()" },
+    { label: "Bibliografia de Construcionismo e STEAM", run: "window.bibliografiaconstrucionismo()" },
     { label: "--" },
     { label: "Glossários", run: "window.glossarios()"},
 ]);
