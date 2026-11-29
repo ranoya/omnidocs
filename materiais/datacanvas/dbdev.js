@@ -2135,6 +2135,15 @@ window.mpensadores = function () {
   center("Pensadores");
 }
 
+window.maplicacoesprog = function () {
+  if (!exist("Aplicações de Programação para o Design")) {
+    newidoc('https://slidelines.vercel.app/timelineh/?filtra=_culturadedados&startvisible=true&startmiddle=true&pattern=true&followbg=true&allblocks=true&timeheight=95&followbg=true&file=https://docs.google.com/spreadsheets/d/1Hja-7ozKTpcfhVX9sc3FkDH-NLj_RXllFIDTO8EIFV0/edit?gid=16733655#gid=16733655&&theme=https://slidelines.vercel.app/styles/smalltl.css', 'Aplicações de Programação para o Design')
+  }
+  center("Aplicações de Programação para o Design");
+}
+
+
+
 // SUPERMENU
 
 supermenubar("CULTURA DE DADOS");
@@ -2152,10 +2161,11 @@ registermenu(26, "MATERIAIS", [
   { label: 'SLIDES DE CULTURA DE DADOS', run: "window.mslides()" },
   { label: 'DADOS SÃO UM PROBLEMA HUMANO', run: "window.mhumanismo()" },
   { label: 'PENSADORES DE UMA SOCIEDADE DATIFICADA', run: "window.mpensadores()" },
+  { label: 'USOS E APLICAÇÕES DA PROGRAMAÇÃO', run: "window.maplicacoesprog(); "},
   { label: 'CASO PPGDESIGN', run: "window.mcasoppg()" },
   { label: 'DA PRÁTICA À PESQUISA', run: "window.mdapratica()" },
   { label: 'CIÊNCIA, DESIGN & PROGRAMAÇÃO', run: "window.mcdp()" },
-  { label: 'DOCUMENTOS INTEGRADOS E DOCUMENTOS INTELIGENTES', run: "window.mdocsinteligentes()" },
+  { label: 'DOCUMENTOS INTEGRADOS / DOCUMENTOS INTELIGENTES', run: "window.mdocsinteligentes()" },
   { label: 'ESTUDO DE CASO PNCA', run: "window.mpnca()" },
   { label: 'DADOS PNCA', run: "window.openpncadata()" },
 ]);
