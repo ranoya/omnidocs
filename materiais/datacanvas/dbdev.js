@@ -2071,7 +2071,7 @@ window.mslides = function () {
 }
 window.mhumanismo = function () {
   if (!exist("Humanismo de Dados")) {
-    newidoc('https://slidelines.vercel.app/level/?&s=start&allblocks=true&timeheight=100&followbg=true&file=https://docs.google.com/spreadsheets/d/1Hja-7ozKTpcfhVX9sc3FkDH-NLj_RXllFIDTO8EIFV0/edit?gid=117253420#gid=117253420&theme=https://slidelines.vercel.app/styles/leveloptmizednormal.css', 'Humanismo de Dados')
+    newidoc('https://slidelines.vercel.app/canvas/?plugin=https://omnidocs.vercel.app/materiais/datacanvas/dadoshumanos.js', 'Humanismo de Dados')
   }
   center("Humanismo de Dados");
 }
