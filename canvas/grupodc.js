@@ -1777,6 +1777,15 @@ window.notedatat = function () {
   centerlastframe();
 }
 
+window.ferramentas = function () {
+
+    if (!exist("Ferramentas")) {
+        newidoc("https://visse.vercel.app/ferramentas/paralaxe2.html?fg=ffffff&cv=793e3eee&bg=f19b71&filtra=", "Ferramentas", 799, 943, 5880, 3780);
+    }
+
+    center("Ferramentas");
+}
+
 // Menu antigo desligado
 /*
 window.nomenu = function () {
@@ -1920,6 +1929,7 @@ registermenu(240, "RECURSOS", [
     { label: "Relação de Periódicos", run: "window.periodicos()" },
     { label: "--" },
     { label: "Acervos e Materiais", run: "window.acervos()" },
+    { label: "Software e Ferramentas", run: "window.ferramentas()" },
     { label: "Recursos de IA", run: "window.recursos()" },
     { label: "Materiais de Pesquisa", run: "window.materiaisdepesquisa()" },
     { label: "Coleção de Citações", run: "window.poepesq()"},
