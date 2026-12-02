@@ -4,12 +4,45 @@ autoplainparallax(["https://omnifolio.vercel.app/omnifiles/cover_storytelling.sv
     "https://omnifolio.vercel.app/omnifiles/pages_diferencajogos.svg",
     "https://omnifolio.vercel.app/omnifiles/page_interactivefiction.svg",
     "https://omnifolio.vercel.app/omnifiles/pdp11_cave.jpg",
-    "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:y3bat4xb5srtsrknt7twpvy5/bafkreia2bd444q2vwi2w4pw7qv5r2sri53yqtpg235aguaxfjacgxwau7i@jpeg",
-    "https://omnifolio.vercel.app/omnifiles/page_interactivefiction2.svg",
-    "https://www.youtube.com/embed/O3etkSoHrR8",
-    "https://omnifolio.vercel.app/omnifiles/antic_adventuresonline.png",
+    "https://omnifolio.vercel.app/omnifiles/page_interactivefiction2.svg"
+    ], "Referências", "transparent", "70%", "0%");
+
+autoplainslides([
+    "https://www.youtube.com/embed/O3etkSoHrR8"
+    ], "Referências", "transparent", "0%");
+
+autoplainparallax([
+    "https://omnifolio.vercel.app/omnifiles/antic_adventuresonline.png"
+    ], "Referências", "transparent", "70%", "0%");
+
+autoplainslides([
+    "https://www.youtube.com/embed/O3etkSoHrR8"], "Referências", "transparent", "0%");
+
+
+autoplainparallax([
+    "https://omnifolio.vercel.app/omnifiles/antic_adventuresonline.png"], "Referências", "transparent", "70%", "0%");  
+    
+    
+
+autoplainslides([
     "https://www.youtube.com/embed/mWNgQdybISA?si=gZkXVpi_0I94tfF3",
-    "https://www.youtube.com/embed/qXAubRZ-qjw?si=M4nNRYiUX94luY_0",
+    "https://www.youtube.com/embed/qXAubRZ-qjw?si=M4nNRYiUX94luY_0"], "Referências", "transparent", "0%");  
+
+autoplainparallax([
+    "https://omnifolio.vercel.app/omnifiles/pages_colossalcavezork.svg",
+    ], "Referências", "transparent", "70%", "0%");  
+
+autoplainparallax([
+    "https://omnifolio.vercel.app/omnifiles/pages_colossalcavezork.svg"], "Referências", "transparent", "70%","0%");  
+
+
+autoplainslides([
+    "https://www.youtube.com/embed/GyDVkKxzGYU?si=iOYS_blJkWwuzQtL",
+    "https://www.youtube.com/embed/lUH8nR-_Jfc?si=Tod0lkk9N9PcZTrZ",
+    ], "Referências", "transparent", "0%");  
+
+
+autoplainparallax([
     "https://omnifolio.vercel.app/omnifiles/pages_colossalcavezork.svg",
     "https://www.youtube.com/embed/GyDVkKxzGYU?si=iOYS_blJkWwuzQtL",
     "https://www.youtube.com/embed/lUH8nR-_Jfc?si=Tod0lkk9N9PcZTrZ",
@@ -65,7 +98,8 @@ autoplainparallax(["https://omnifolio.vercel.app/omnifiles/cover_storytelling.sv
     "https://visse.vercel.app/v2-interactivefiction/?fg=ffffff&bg=000000&shadow=_gera3&titulo=Terceira%20Gera%C3%A7%C3%A3o%20de%20Fic%C3%A7%C3%B5es%20Interativas",
     "https://visse.vercel.app/v2-interactivefiction/?shadow=_book&bg=000000&fg=ffffff&titulo=Livros%20e%20Experimentos%20Liter%C3%A1rios%20Digitais",
     "https://omnifolio.vercel.app/omnifiles/pages_computacaofisica.svg",
-    "https://visse.vercel.app/v2-interactivefiction/?shadow=_phys&bg=000000&fg=ffffff&titulo=Narrativas%20com%20Intera%C3%A7%C3%A3o%20F%C3%ADsica"], "Referências", "transparent", "10%", "0%");
+    "https://visse.vercel.app/v2-interactivefiction/?shadow=_phys&bg=000000&fg=ffffff&titulo=Narrativas%20com%20Intera%C3%A7%C3%A3o%20F%C3%ADsica"], "Referências", "transparent", "70%", "0%");  
+
 
 bump();
 
