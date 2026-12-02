@@ -65,7 +65,7 @@ autoplainparallax(["https://omnifolio.vercel.app/omnifiles/cover_storytelling.sv
     "https://visse.vercel.app/v2-interactivefiction/?fg=ffffff&bg=000000&shadow=_gera3&titulo=Terceira%20Gera%C3%A7%C3%A3o%20de%20Fic%C3%A7%C3%B5es%20Interativas",
     "https://visse.vercel.app/v2-interactivefiction/?shadow=_book&bg=000000&fg=ffffff&titulo=Livros%20e%20Experimentos%20Liter%C3%A1rios%20Digitais",
     "https://omnifolio.vercel.app/omnifiles/pages_computacaofisica.svg",
-    "https://visse.vercel.app/v2-interactivefiction/?shadow=_phys&bg=000000&fg=ffffff&titulo=Narrativas%20com%20Intera%C3%A7%C3%A3o%20F%C3%ADsica"], "Referências", "transparent", "16%", "1%");
+    "https://visse.vercel.app/v2-interactivefiction/?shadow=_phys&bg=000000&fg=ffffff&titulo=Narrativas%20com%20Intera%C3%A7%C3%A3o%20F%C3%ADsica"], "Referências", "transparent", "10%", "0%");
 
 bump();
 
