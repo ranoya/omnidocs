@@ -107,3 +107,14 @@ nocontrols();
 setPan(-100);
 nodev();
 nosnap();
+
+infocus = function (t) {
+    if (t == "Referências 4") { 
+
+        transitionBackground("#fa7e02");
+    } else {
+        transitionBackground();
+    }
+        
+
+}
