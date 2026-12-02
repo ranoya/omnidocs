@@ -20,3 +20,4 @@ nocontrols();
 setZoom(1.6);
 setPan(-100);
 nodev();
+nosnap();
