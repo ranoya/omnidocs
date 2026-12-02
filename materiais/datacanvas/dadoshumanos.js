@@ -1,4 +1,4 @@
-setTheme("light");
+setTheme("Github Dark");
 
 autoparallax(["https://omnifolio.vercel.app/slides/designedados/dadoshumanos-construcao.svg",
     "https://omnifolio.vercel.app/omnifiles/joseduarte_workshop1.png",
@@ -17,5 +17,6 @@ autoparallax(["https://omnifolio.vercel.app/slides/designedados/dadoshumanos-con
 bump();
 
 nocontrols();
-setPan(100);
+setZoom(1.6);
+setPan(-100);
 nodev();
