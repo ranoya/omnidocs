@@ -12,7 +12,7 @@ autoparallax(["https://omnifolio.vercel.app/slides/designedados/dadoshumanos-con
     "https://omnifolio.vercel.app/omnifiles/joseduarte_workshop7.png",
     "https://omnifolio.vercel.app/omnifiles/joseduarte_workshop8.png",
     "https://omnifolio.vercel.app/omnifiles/joseduarte_workshop9.gif",
-    "https://omnifolio.vercel.app/slides/designedados/dadoshumanos-designcomdados.svg"], "Dados Humanos", "40%", "2%");
+    "https://omnifolio.vercel.app/slides/designedados/dadoshumanos-designcomdados.svg"], "Dados Humanos", "70%", "1%");
 
 bump();
 
