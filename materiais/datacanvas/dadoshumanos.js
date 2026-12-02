@@ -1,6 +1,6 @@
 setTheme("Github Dark");
 
-autoparallax(["https://omnifolio.vercel.app/slides/designedados/dadoshumanos-construcao.svg",
+autoplainparallax(["https://omnifolio.vercel.app/slides/designedados/dadoshumanos-construcao.svg",
     "https://omnifolio.vercel.app/omnifiles/joseduarte_workshop1.png",
     "https://omnifolio.vercel.app/omnifiles/joseduarte_workshop2.png",
     "https://omnifolio.vercel.app/omnifiles/joseduarte_workshop3.png",
@@ -12,7 +12,7 @@ autoparallax(["https://omnifolio.vercel.app/slides/designedados/dadoshumanos-con
     "https://omnifolio.vercel.app/omnifiles/joseduarte_workshop7.png",
     "https://omnifolio.vercel.app/omnifiles/joseduarte_workshop8.png",
     "https://omnifolio.vercel.app/omnifiles/joseduarte_workshop9.gif",
-    "https://omnifolio.vercel.app/slides/designedados/dadoshumanos-designcomdados.svg"], "Dados Humanos", "#000000", "70%", "1%");
+    "https://omnifolio.vercel.app/slides/designedados/dadoshumanos-designcomdados.svg"], "Dados Humanos", "transparent", "70%", "1%");
 
 bump();
 
