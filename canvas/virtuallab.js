@@ -1719,6 +1719,13 @@ window.quadrodata = function () {
     center("Quadro Cultura de Dados");
 }
 
+window.tutoriais = function () {
+    if (!exist("Tutoriais")) {
+        newidoc("https://omnidocs.vercel.app/materiais/recursos/?bg=f9dbad&nomenu=true&titulo=Instru%C3%A7%C3%B5es%20e%20Tutoriais&filtra=Tutoriais", "Tutoriais", 660, 930, 2760, 4860);
+    }
+    center("Tutoriais");
+}
+
 window.recursos = function () {
     if (!exist("Notebooks")) {
         newidoc("https://omnidocs.vercel.app/materiais/recursos/?&nomenu=true&titulo=Bibliografias%20em%20NotebookLM&filtra=NotebookLM", "Notebooks", 660, 930, 2760, 3780);
@@ -2083,6 +2090,7 @@ registermenu(240, "RECURSOS", [
     { label: "Relação de Periódicos", run: "window.periodicos()" },
     { label: "--" },
     { label: "Acervos e Materiais", run: "window.acervos()" },
+    { label: "Instruções e Tutoriais", run: "window.tutoriais()" },
     { label: "Software e Ferramentas", run: "window.ferramentas()" },
     { label: "Recursos de IA", run: "window.recursos()" },
     { label: "Materiais de Pesquisa", run: "window.materiaisdepesquisa()" },
