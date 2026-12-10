@@ -359,6 +359,10 @@
 
     <script>
 
+        let canvas = function(cmd) {
+            parent.postMessage(cmd, "*");
+        }
+
         let mostra = function(i) {
 
             let link = `<p>${dataselected[i].ObraRef}</p>`;
@@ -453,13 +457,25 @@
 
             for (let i = 0; i < data.length; i++) {
 
-                    code += `<a href='${dados[i].link}' target='${dados[i].forma}' class="listaitem">
+                    if (dados[i].forma == "canvas") {
+                        code += `<a href='javascript:canvas(\'${dados[i].link}\');' class="listaitem">
                             ${dados[i].tipo}<br>
                             <div class="blocotermos">
                                 <div>${dados[i].titulo}</div>
                             </div>
                             
                         </a>`;
+                    } else {
+                        code += `<a href='${dados[i].link}' target='${dados[i].forma}' class="listaitem">
+                            ${dados[i].tipo}<br>
+                            <div class="blocotermos">
+                                <div>${dados[i].titulo}</div>
+                            </div>
+                            
+                        </a>`;
+                    }
+
+                    
  
             }
 
