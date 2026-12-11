@@ -24,7 +24,7 @@ function draw() {
 
     fill("#FF5500");
 
-    text(dados[i].ano, 50, 40);
+    text(dados[0].ano, 50, 40);
 
     for (let i = 0; i < dados.length; i++) {
         rect(50, 50 + (i * 20), ((parseInt(dados[i].ano) - init) * 20), 15);
