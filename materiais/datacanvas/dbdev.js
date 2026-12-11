@@ -1974,7 +1974,7 @@ registermenu(220, "PLANILHAS E DB", [
   { label: 'DATASET EXEMPLO PARA SQL QUERY', run: "window.dataset()" },
   { label: 'DATASET EXEMPLO PARA DATAT', run: "window.datatgsdata()" },
   { label: "INSTRUÇÕES DO SQL QUERY", run: "window.notedb()" },
-  { label: "INSTRUÇÕES DO SQL QUERY", run: "window.notedatat()" }
+  { label: "INSTRUÇÕES DO DATAT", run: "window.notedatat()" }
 ]);
 
 window.openclaudio = function () {
@@ -2225,7 +2225,7 @@ registermenu(722, "FERRAMENTAS", [
   { label: 'DATASET EXEMPLO PARA SQL QUERY', run: "window.dataset()" },
   { label: "INSTRUÇÕES DO SQL QUERY", run: "window.notedb()" },
   { label: 'DATASET EXEMPLO PARA DATAT', run: "window.datatgsdata()" },
-  { label: "INSTRUÇÕES DO SQL QUERY", run: "window.notedatat()" },
+  { label: "INSTRUÇÕES DO DATAT", run: "window.notedatat()" },
   { label: "--" },
   { label: "TIPOS DE DADOS", run: "window.tiposdedados()" },
   { label: "--" },
