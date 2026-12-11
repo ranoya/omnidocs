@@ -1,14 +1,13 @@
 /* 
- * Desfaça a conexão existente entre a janela de dados e
- * o editor de código, e conecte uma segunda janela com
- * dados que foram filtrados da primeira janela de dados
+ * Conecte a janela de dados com o editor de código e
+ * rode o processamento de visualização. Depois, 
+ * filtre os dados com alguma das funções do DataT,
+ * conecte a nova janela com o editor e rode o
+ * processamento novamente.
  * 
- * Utilize alguma das funções do DataT para isso. Ex:
- * 
- * btwfilter(arr, "ano", "1990>@>2000");
- * 
+ * Exemplo de função para filtragem:
+ * btwfilter(arr, "ano", "1990>@>2000")
  */
-
 
 function setup() {
     createCanvas(windowWidth, windowHeight);
