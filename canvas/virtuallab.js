@@ -1,4 +1,4 @@
-setTheme("rose pine down");
+setTheme("rose pine dawn");
 multicolor();
 inertia();
 
@@ -3778,7 +3778,6 @@ highlight();
 
 devmode();
 ungroovy();
-setTheme("Light");
 inertia();
 
 
