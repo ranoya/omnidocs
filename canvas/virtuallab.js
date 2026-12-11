@@ -4149,11 +4149,6 @@ window.listaeditores = function () {
 
 
 
-notedb();
-
-notedatat();
-
-
 //
 // -- CODE EDITOR (v2) -------------------------------------------------------------------
 //
