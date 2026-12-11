@@ -2083,6 +2083,8 @@ window.openportras = function () {
 
 
 registermenu(435, "DATAVIZ", [ 
+  { label: "EXEMPLO DE CONSTRUÇÃO DE VISUALIZAÇÃO", run: "window.exemploviz()" },
+  { label: "--" },
   { label: "ARTEFATOS DE VISUALIZAÇÃO", run: "window.openvisualizacoes()" },
   { label: "NARRATIVAS COM INTERAÇÃO", run: "window.opennixd()" },
   { label: 'COMPONENTES DE DATAVIZ', run: "window.opencpdv()" },
