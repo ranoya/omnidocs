@@ -1,0 +1,1 @@
+$_DATAOUT = "String enviada da janela Saída de Dados";
