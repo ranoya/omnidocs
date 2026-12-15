@@ -2,6 +2,7 @@ multicolor();
 setTempTheme("Rose Pine Moon");
 setTransparentBackground();
 centerControls();
+nodev();
 
 svg(`
     

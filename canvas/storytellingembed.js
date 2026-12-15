@@ -1,4 +1,4 @@
-
+nodev();
 multicolor();
 setTempTheme("rose-pine-dawn");
 

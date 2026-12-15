@@ -3,6 +3,7 @@ setZoom(.5);
 groovy();
 multicolor();
 inertia();
+nodev();
 
 newframe(
   "https://www.ranoya.com/pt/arqueologia/?nomenu=true&temptheme=cleantext",

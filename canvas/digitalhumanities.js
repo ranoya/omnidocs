@@ -1,6 +1,7 @@
 multicolor();
 setTempTheme("Rose Pine Moon");
 inertia();
+miniMap();
 
 svg(`
     

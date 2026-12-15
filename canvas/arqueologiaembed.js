@@ -5,6 +5,7 @@ multicolor();
 groovy();
 centerControls();
 inertia();
+nodev();
 
 newframe(
   "https://www.ranoya.com/pt/arqueologia/?nomenu=true&temptheme=cleantext",

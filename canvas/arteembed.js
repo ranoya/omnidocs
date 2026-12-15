@@ -4,6 +4,7 @@ setZoom(.35);
 multicolor();
 groovy();
 centerControls();
+nodev();
 
 
 svg(`https://omnidocs.vercel.app/canvas/postit1980.svg`, "Postit 1980", 399, 254, 317, 1100);
