@@ -2,6 +2,8 @@ ungroovy();
 setTheme("rose pine dawn");
 multicolor();
 inertia();
+setBackground("#d9afdb");
+devmode();
 
 
 // =================================================================================================
@@ -1892,6 +1894,17 @@ window.maplicacoesprog = function () {
 }
 
 
+let minim = false;
+
+window.toggleminimap = function() {
+  if (!minim) {
+    miniMap();
+    minim = true;
+  } else {
+    noMiniMap();
+  }
+}
+
 
 // SUPERMENU
 
@@ -2280,6 +2293,7 @@ registermenu(832, "CANVAS", [
   { label: "Anotações", run: "draw()" },
   { label: "--" },
   { label: "Relógio", run: "togglerelogio()" },
+  { label: "Mini Map", run: "window.toggleminimap()" },
   { label: "--" },
   { label: "ZOOM 100%", run: "setZoom(1)" },
   { label: "ZOOM 65%", run: "setZoom(.65)" },
@@ -2289,10 +2303,7 @@ registermenu(832, "CANVAS", [
 
 
 
-devmode();
-ungroovy();
-setTheme("Light");
-inertia();
+
 
 
 // =================================================================================================
