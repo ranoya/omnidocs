@@ -2254,11 +2254,11 @@ registermenu(330, "CANVAS", [
     { label: "Command Palette", run: "window.poe()" },
     { label: "--" },
     { label: "Linha de Comando", run: "floatdevmode()" },
-    { label: "Fechar Linha de Comando", run: "nodev()" },
+    { label: "MiniMap", run: "miniMap()" },
 ]);
 
 
-
+miniMap();
 setZoom(.8);
 grupodepesquisa();
 highlight();
