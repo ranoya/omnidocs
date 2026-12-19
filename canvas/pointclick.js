@@ -1,5 +1,5 @@
 setTempTheme("light");
-setTransparentBackground();
+setBackground("#b3b095");
 setZoom(.7);
 singlecolor();
 centerControls();
