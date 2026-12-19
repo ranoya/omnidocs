@@ -31,6 +31,21 @@ window.menu = function () {
       setPan(0, 0);
 }
 
+window.visualcodeblocks = function () {
+  let b = getcssv("--bg");
+  let t = getcssv("--text");
+  let a = getcssv("--accent");
+  let m = getcssv("--muted");
+  let pb = getcssv("--panel-border");
+  let wh = getcssv("--win-header");
+
+if (!exist("Visual Code Blocks")) {
+  newidoc(`https://omnicode.vercel.app/canvas/poe.html?filtra=Visual%20Code%20Blocks&text=${t}&accent=${a}&muted=${m}&bg=${b}&panel-border=${pb}&win-header=${wh}&source=https://docs.google.com/spreadsheets/d/1K821gEs1HUvW4brTu_VRziZ6nr1wPvItNMQz5P3srtg/edit?gid=263245476#gid=263245476`, "Visual Code Blocks", 335, 556, 63, 68);
+  }
+  
+  center("Visual Code Blocks");
+}
+
 window.noteinstruct = function () {
   if (!exist("Instruções")) {
     omninotebook("https://omnicode.vercel.app/notebook/creativecode.html", "Instruções");
@@ -693,3 +708,54 @@ if (localStorage.getItem('permamenu') != 'desligado') {
   menu();
 }
 
+supermenubar("LABORATÓRIO VIRTUAL DE PROGRAMAÇÃO");
+
+registermenu(30, "PROGRAMAÇÃO", [ 
+  
+  { label: 'Editor de Código', run: "code()" },
+  { label: 'Notebook Computacional', run: "omninotebook()" },
+  { label: 'Editor descartável', run: "omnicodelive()" },
+  { label: "--" },
+  { label: "Todos os ambientes de programação", run: "menu()" },
+  { label: "Ambientes antigos de programação", run: "legacy()" },
+  { label: "--" },
+  { label: "Componentes", run: "visualcodeblocks()" },
+  
+]);
+
+registermenu(140, "REFERÊNCIAS", [ 
+  
+  { label: 'Programação Javascript para Designers', run: "pjd()" },
+  { label: 'Codetour: Programação Orientada a Objetos', run: "poo()" },
+  { label: "--" },
+  { label: 'Coleção de Exemplos', run: "exemplos()" },
+  { label: 'Exemplos desenvolvidos em sala de aula', run: "exemplosweb()" },
+  { label: "--" },
+  { label: "Dicionário de HTML", run: "dicionariohtml()" },
+  { label: "Dicionário CSS", run: "dicionariocss()" },
+  { label: "--" },
+  { label: "Documentações das ferramentas do laboratório", run: "omnihelp()" },
+
+]);
+
+registermenu(240, "CANVAS", [ 
+  
+  { label: "Limpa a tela", run: "removeall()" },
+  { label: "--" },
+  { label: "Zoom 100%", run: "setZoom(1)" },
+  { label: "Zoom 75%", run: "setZoom(.75)" },
+  { label: "Zoom 65%", run: "setZoom(.65)"},
+  { label: "Zoom 50%", run: "setZoom(.5)" },
+  { label: "--" },
+  { label: "Liga MiniMap", run: "miniMap()" },
+  { label: "Desliga MiniMap", run: "noMiniMap()" },
+  { label: "--" },
+  { label: "Anotações", run: "draw()" },
+  { label: "--" },
+  { label: "Command Palette", run: "togglecommandpalette()" },
+  { label: "--" },
+  { label: "Linha de Comando", run: "devmode()" }
+
+]);
+
+miniMap();
