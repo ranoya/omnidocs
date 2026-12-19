@@ -2937,23 +2937,7 @@ window.foro = function () {
   center("Foro de Teresina");
 }
 
-setTheme("rose pine dawn");
-love();
-snap();
-setZoom(1);
-highlight();
 
-
-
-devmode();
-ungroovy();
-inertia();
-
-
-
-
-
-      
 
 window.listaeditores = function () {
   if (!exist("Editores de Código")) {
@@ -3130,3 +3114,16 @@ window.tortuga = function () {
       window.outrun = function() {
         rundoc("Out run", "openretro", {core: "fbneo", rom: "files/outrun.zip"});
       }
+
+
+setTheme("rose pine dawn");
+love();
+snap();
+setZoom(1);
+highlight();
+
+
+
+devmode();
+ungroovy();
+inertia();
