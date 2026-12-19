@@ -2963,3 +2963,170 @@ window.listaeditores = function () {
   center("Editores de Código");
 }
 
+
+let mylove = 0;
+      window.love = function() {
+        groovy();
+        if (mylove == 0) {
+          if (!exist("Love 1")) {
+            polaroid("https://omnicode.vercel.app/canvas/fotoamores.jpeg", "Minhas paixões", "Love 1", 216, 252, "80%", "3%");
+          }
+          widget("Love 1");
+        }
+
+        if (mylove == 1) {
+          if (!exist("Love 2")) {
+            polaroid("https://omnicode.vercel.app/canvas/fotoHelena.jpeg", "Minhas paixões", "Love 2", 216, 288, "80%", "25%");
+          }
+          widget("Love 2");
+        }
+
+        if (mylove == 2) {
+          if (!exist("Love 3")) {
+            polaroid("https://omnicode.vercel.app/canvas/fotoGael.jpeg", "Minhas paixões", "Love 3", 216, 347, "80%", "60%");
+          }
+          widget("Love 3");
+        }
+
+        if (mylove == 3) {
+          if (!exist("Love 4")) {
+            polaroid("https://omnicode.vercel.app/canvas/GaelBebe.jpeg", "Minhas paixões", "Love 4", 216, 347, "80%", "60%");
+          }
+          widget("Love 4");
+        }
+
+        mylove++;
+        if (mylove > 3) {
+          mylove = 0;
+        }
+
+        ungroovy();
+        
+}
+      
+window.tortuga = function () {
+        run("Yeah!", "openwarphoto", {});
+      };
+
+      window.openretro = function (id, dados) {
+        document.getElementById(id).innerHTML =
+          `<iframe src="https://namco.vercel.app/?core=${dados.core}&rom=${dados.rom}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreeen style="width:100%;height:100%;border:none;display:block;"></iframe>`;
+      }
+
+      window.openmsx = function (id, dados) {
+        document.getElementById(id).innerHTML =
+          `<iframe src="https://namco.vercel.app/sx/?ROM=${dados.rom}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreeen style="width:100%;height:100%;border:none;display:block;"></iframe>`;
+      }
+
+      window.kingsvalley = function() {
+        rundoc("King's Valley", "openmsx", {rom: "kv.rom"});
+      }
+
+      window.mopiranger = function() {
+        rundoc("Mopiranger", "openmsx", {rom: "mpr.rom"});
+      }
+
+      window.goonies = function() {
+        rundoc("Goonies", "openmsx", {rom: "goo.rom"});
+      }
+
+      window.skooter = function() {
+        rundoc("Skooter", "openmsx", {rom: "skt.rom"});
+      }
+
+       window.theseus = function() {
+        rundoc("Theseus", "openmsx", {rom: "thseus.rom"});
+      }
+
+       window.pingpong = function() {
+        rundoc("Ping Pong", "openmsx", {rom: "kpp.rom"});
+      }
+
+      window.karateka = function() {
+        newidoc("https://apple2ts.com/?appmode=embed&crtdistort=off&color=green&scanlines=on&ghosting=off&#https://namco.vercel.app/a2/disk/Karateka.do", "Karateka");
+      }
+
+      window.loderunner = function() {
+        newidoc("https://apple2ts.com/?appmode=embed&crtdistort=off&color=green&scanlines=off&ghosting=off&#https://namco.vercel.app/a2/disk/Loderunner.dsk", "Lode Runner");
+      }
+
+      window.wingcommander = function() {
+        newidoc("https://namco.vercel.app/interfaces/?rom=wc1", "Wing Commander");
+      }
+
+      window.prince = function() {
+        newidoc("https://namco.vercel.app/interfaces/?rom=bbpop", "Prince of Persia");
+      }
+
+      window.a10 = function() {
+        newidoc("https://namco.vercel.app/interfaces/?rom=a10tk", "A-10 Tank Killer");
+      }
+    
+
+      window.pitfall = function() {
+        rundoc("Pitfall", "openretro", {core: "atari2600", rom: "files/pf.b"});
+      }
+
+      window.riverraid = function() {
+        rundoc("River Raid", "openretro", {core: "atari2600", rom: "files/rr.b"});
+      }
+
+      window.adventure = function() {
+        rundoc("Adventure", "openretro", {core: "atari2600", rom: "files/adv.b"});
+      }
+
+      window.shaolin = function() {
+        rundoc("Shao-lin's Road", "openretro", {core: "fbneo", rom: "files/kicker.zip"});
+      }
+
+      window.kong = function() {
+        rundoc("Donkey Kong", "openretro", {core: "fbneo", rom: "files/dkong.zip"});
+      }
+
+      window.tmnt = function() {
+        rundoc("TMNT", "openretro", {core: "fbneo", rom: "files/tmnt.zip"});
+      }
+
+      window.asteroids = function() {
+        rundoc("Asteroids", "openretro", {core: "fbneo", rom: "files/astdelux.zip"});
+      }
+
+      window.xevious = function() {
+        rundoc("Xevious", "openretro", {core: "fbneo", rom: "files/xevious.zip"});
+      }
+
+      window.afterburner = function() {
+        rundoc("After Bruner 2", "openretro", {core: "fbneo", rom: "files/aburner2.zip"});
+      }
+
+      window.baddudes = function() {
+        rundoc("Bad Dudes", "openretro", {core: "fbneo", rom: "files/baddudes.zip"});
+      }
+
+      window.doubledragon = function() {
+        rundoc("Double Dragon 2", "openretro", {core: "fbneo", rom: "files/ddragon2.zip"});
+      }
+
+      window.elevatoraction = function() {
+        rundoc("Elevator Action", "openretro", {core: "fbneo", rom: "files/elevator.zip"});
+      }
+
+      window.goldenaxe = function() {
+        rundoc("Golden Axe", "openretro", {core: "fbneo", rom: "files/goldnaxe.zip"});
+      }
+
+      window.galaxian = function() {
+        rundoc("Galaxian", "openretro", {core: "fbneo", rom: "files/galaxian.zip"});
+      }
+
+      window.galaga = function() {
+        rundoc("Galaga", "openretro", {core: "fbneo", rom: "files/galaga.zip"});
+      }
+
+      window.pacman = function() {
+        rundoc("Pac-Man", "openretro", {core: "fbneo", rom: "files/pacman.zip"});
+      }
+
+      window.outrun = function() {
+        rundoc("Out run", "openretro", {core: "fbneo", rom: "files/outrun.zip"});
+      }
