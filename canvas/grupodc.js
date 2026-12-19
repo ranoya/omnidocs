@@ -2253,8 +2253,7 @@ registermenu(330, "CANVAS", [
     { label: "--" },
     { label: "Command Palette", run: "window.poe()" },
     { label: "--" },
-    { label: "Linha de Comando", run: "floatdevmode()" },
-    { label: "MiniMap", run: "miniMap()" },
+    { label: "Linha de Comando", run: "floatdevmode()" }
 ]);
 
 
