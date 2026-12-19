@@ -1,5 +1,5 @@
 ungroovy();
-setTransparentBackground();
+setBackground("#debe34");
 centerControls();
 setTempTheme("light");
 multicolor();
