@@ -805,6 +805,7 @@ registermenu(140, "REFERÊNCIAS", [
   { label: "--" },
   { label: 'Programação Javascript para Designers', run: "pjd()" },
   { label: 'Codetour: Programação Orientada a Objetos', run: "poo()" },
+  { label: 'Referência de Programação em P5', run: "refp5js()" },
   { label: "--" },
   { label: 'Coleção de Exemplos', run: "exemplos()" },
   { label: 'Exemplos desenvolvidos em sala de aula', run: "exemplosweb()" },
