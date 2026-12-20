@@ -1813,6 +1813,14 @@ window.aulasoutros = function () {
   
 }
 
+window.refp5js = function () {
+    if (!exist("Referência P5")) {
+        newidoc("https://p5js.org/reference/", "Referência P5", 1530, 960, -3900, 1110);
+    }
+
+    center("Referência P5");
+}
+
 window.exemplodatainout = function () {
   code("https://omnidocs.vercel.app/livros/assets/codigojs/canvasdadosenvia.js", "Javascript", 604, 237, 335, -1500, "Saída de Dados");
   code("https://omnidocs.vercel.app/livros/assets/codigojs/canvasdadosrecebidos.js", "Javascript", 423, 200, 1112, -1850, "Entrada de Dados");

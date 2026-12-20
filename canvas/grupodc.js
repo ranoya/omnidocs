@@ -2053,6 +2053,14 @@ window.aulasoutros = function () {
   
 }
 
+window.refp5js = function () {
+    if (!exist("Referência P5")) {
+        newidoc("https://p5js.org/reference/", "Referência P5", 1530, 960, -3900, 1110);
+    }
+
+    center("Referência P5");
+}
+
 window.noteinstruct = function () {
   if (!exist("Instruções")) {
     omninotebook("https://omnicode.vercel.app/notebook/creativecode.html", "Instruções");
