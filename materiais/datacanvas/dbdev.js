@@ -1046,8 +1046,29 @@ window.lousa50 = function () {
         newidoc("https://www.tldraw.com/f/U4Iogb18xB5LgkXfbPDoW?d=v0.0.1380.845.ogNN7oCscCBHnPuTfXXn-", "Lousa Digital", 1326, 765, -2251, -1059);
     }
     widget("Lousa Digital");
-    setPosition("Lousa Digital", "45%", "95%", "51%", "4%");
+    setPosition("Lousa Digital", "45%", "95%", 3, 40);
+    noMiniMap();
     lock("Lousa Digital");
+}
+
+window.usandoomnigraph = function () {
+  if (!exist("Usando o Omnigraph")) {
+    newidoc("https://www.youtube.com/embed/hs-UBRJyFKI?si=Z9eQaNc00TDPN5UF", "Usando o Omnigraph", 1020, 570);
+
+  }
+  
+  center("Usando o Omnigraph");
+}
+
+window.aulasoutros = function () {
+  if (!exist("Aulas Online")) {
+
+    newidoc("https://slidelines.vercel.app/timelineh/?&filtra=githubpoet-&inverttopicos=true&startmiddle=true&startvisible=true&allblocks=true&pattern=true&allowverticalscroll=true&timeheight=110&followbg=true&file=https://docs.google.com/spreadsheets/d/1Hja-7ozKTpcfhVX9sc3FkDH-NLj_RXllFIDTO8EIFV0/edit?gid=958227439#gid=958227439&theme=https://slidelines.vercel.app/styles/pensadoresdc.css", "Aulas Online", 1530, 960, -2160, 2190);
+
+  }
+
+  center("Aulas Online");
+  
 }
 
 
@@ -1432,6 +1453,10 @@ window.mvidsvg = function () {
 
 
 registermenu(651, "VÍDEOS", [ 
+  { label: "USANDO O OMNIGRAPH", run: "window.usandoomnigraph()" },
+  { label: "--" },
+  { label: "AULAS DE PROGRAMAÇÃO ONLINE", run: "window.aulasoutros()" },
+  { label: "--" },
   { label: "PALESTRA DO THEO GRAY", run: "window.mvidthegray()" },
   { label: "MACINTOSH + MATHEMATICA", run: "window.mvidmacinfinity()" },
   { label: 'WOLFRAM NOTEBOOKS', run: "window.mvidwolfram()" },
