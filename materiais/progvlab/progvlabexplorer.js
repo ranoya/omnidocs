@@ -460,7 +460,13 @@ window.aulasoutros = function () {
   
 }
 
+window.refp5js = function () {
+    if (!exist("Referência P5")) {
+        newidoc("https://p5js.org/reference/", "Referência P5", 1200, 750);
+    }
 
+    center("Referência P5");
+}
 
 
 window.aulashtml = function () {
