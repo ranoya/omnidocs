@@ -450,6 +450,18 @@ window.jupyter = function () {
   jupts++;
 }
 
+window.aulasoutros = function () {
+  if (!exist("Aulas Online")) {
+    newidoc("https://slidelines.vercel.app/timelineh/?&filtra=githubpoet-&inverttopicos=true&startmiddle=true&startvisible=true&allblocks=true&pattern=true&allowverticalscroll=true&timeheight=110&followbg=true&file=https://docs.google.com/spreadsheets/d/1Hja-7ozKTpcfhVX9sc3FkDH-NLj_RXllFIDTO8EIFV0/edit?gid=958227439#gid=958227439&theme=https://slidelines.vercel.app/styles/pensadoresdc.css", "Aulas Online", 870, 690);
+
+  }
+
+  center("Aulas Online");
+  
+}
+
+
+
 
 window.aulashtml = function () {
   if (!exist("Aulas HTML")) {
@@ -802,10 +814,13 @@ registermenu(240, "VÍDEOS", [
   
   { label: "Usando o Omnigraph (este ambiente)", run: "usandoomnigraph()" },
   { label: "--" },
-    { label: "Aulas de Programação Web Gravadas em 2021", run: "aulashtml()" },
-    { label: "Aulas de Processing Gravadas em 2020", run: "aulasprocessing()" },
+  { label: "Aulas de Programação Web Gravadas em 2021", run: "aulashtml()" },
+  { label: "Aulas de Processing Gravadas em 2020", run: "aulasprocessing()" },
   { label: "Aulas de P5 Gravadas em 2021", run: "aulasp5()" },
   { label: "Aula de sintaxe SVG", run: "videosvg()" },
+  { label: "--" },
+  { label: "Aulas online de Outros Professores", run: "aulasoutros()" }
+    
   
 ]);
 
