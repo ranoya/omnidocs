@@ -1,0 +1,13 @@
+<select id="nav_au">
+    <option>Dataviz com Observable</option>
+    <option value="https://www.globo.com">P5.js</option>
+</select>
+
+<script>
+document.getElementById("nav_au").addEventListener("change",() => {
+    window.location.href=document.getElementById("nav_au").value;
+
+    window.parent.location.href = document.getElementById("nav_au").value;
+    }
+);
+</script>
