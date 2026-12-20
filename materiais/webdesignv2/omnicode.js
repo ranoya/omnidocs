@@ -751,9 +751,6 @@ registermenu(140, "REFERÊNCIAS", [
   { label: 'Ementa / Plano de Aula', run: "programadisciplina()" },
   { label: 'Usos da programação para profissionais de design', run: "usosdaprogramacao()" },
   { label: "--" },
-  { label: 'Programação Javascript para Designers', run: "pjd()" },
-  { label: 'Codetour: Programação Orientada a Objetos', run: "poo()" },
-  { label: "--" },
   { label: 'Coleção de Exemplos', run: "exemplos()" },
   { label: 'Exemplos desenvolvidos em sala de aula', run: "exemplosweb()" },
   { label: "--" },
@@ -770,6 +767,8 @@ registermenu(240, "VÍDEOS", [
   { label: "--" },
   { label: "Aulas de Programação Web Gravadas (2021)", run: "aulashtml()" },
   { label: "Aula de sintaxe SVG", run: "videosvg()" },
+  { label: "--" },
+  { label: "Aulas online de Outros Professores", run: "aulasoutros()" }
   
 ]);
 
