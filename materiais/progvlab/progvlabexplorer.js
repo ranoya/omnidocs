@@ -62,9 +62,11 @@ window.programadisciplinadgen = function () {
 window.usosdaprogramacao = function () {
 
   if (!exist("Usos da programação")) {
-    newidoc("https://slidelines.vercel.app/level/?filtra=_webdesign&s=start&allblocks=true&timeheight=100&followbg=true&file=https://docs.google.com/spreadsheets/d/1Hja-7ozKTpcfhVX9sc3FkDH-NLj_RXllFIDTO8EIFV0/edit?gid=16733655#gid=16733655&&theme=https://slidelines.vercel.app/styles/leveloptmizednormal.css", "Usos da programação");
-  }
-
+      newidoc("https://slidelines.vercel.app/level/?filtra=_futuro&s=start&allblocks=true&timeheight=100&followbg=true&file=https://docs.google.com/spreadsheets/d/1Hja-7ozKTpcfhVX9sc3FkDH-NLj_RXllFIDTO8EIFV0/edit?gid=16733655#gid=16733655&&theme=https://slidelines.vercel.app/styles/leveloptmizednormal.css", "Usos da programação");
+      
+     
+    }
+    
   center("Usos da programação");
 }
 
@@ -459,6 +461,27 @@ window.aulashtml = function () {
   
 }
 
+
+window.aulasprocessing = function () {
+  if (!exist("Aulas Processing")) {
+    newidoc("https://slidelines.vercel.app/timelineh/?s=init&pattern=true&timelineheight=60px&startvisible=true&allowverticalscroll=true&timeheight=110&followbg=true&theme=https://slidelines.vercel.app/styles/aulas.css&file=https://docs.google.com/spreadsheets/d/1Hja-7ozKTpcfhVX9sc3FkDH-NLj_RXllFIDTO8EIFV0/edit#gid=153342382&&", "Aulas Processing", 870, 690);
+
+  }
+
+  center("Aulas Processing");
+  
+}
+
+window.aulasp5 = function () {
+  if (!exist("Aulas P5")) {
+    newidoc("https://slidelines.vercel.app/timelineh/?allblocks=true&s=init&pattern=true&timelineheight=60px&startvisible=true&allowverticalscroll=true&timeheight=110&followbg=true&theme=https://slidelines.vercel.app/styles/aulas.css&file=https://docs.google.com/spreadsheets/d/1Hja-7ozKTpcfhVX9sc3FkDH-NLj_RXllFIDTO8EIFV0/edit#gid=1137246981&", "Aulas P5", 870, 690);
+
+  }
+
+  center("Aulas P5");
+  
+}
+
 window.videosvg = function () {
   if (!exist("Aulas SVG")) {
     newidoc("https://www.youtube.com/embed/EZ_mN0gaibQ?si=NmgMwbKA3MPRqaUP", "Aula SVG", 1020, 570);
@@ -759,6 +782,7 @@ registermenu(140, "REFERÊNCIAS", [
   
   { label: 'Plano de Aula - Materiais das Mídias Computacionais', run: "programadisciplina()" },
   { label: 'Plano de Aula - Design Generativo / Paramétrico', run: "programadisciplinadgen()" },
+  { label: "--" },
   { label: 'Usos da programação para profissionais de design', run: "usosdaprogramacao()" },
   { label: "--" },
   { label: 'Programação Javascript para Designers', run: "pjd()" },
@@ -778,7 +802,9 @@ registermenu(240, "VÍDEOS", [
   
   { label: "Usando o Omnigraph (este ambiente)", run: "usandoomnigraph()" },
   { label: "--" },
-  { label: "Aulas de Programação Web Gravadas (2021)", run: "aulashtml()" },
+    { label: "Aulas de Programação Web Gravadas em 2021", run: "aulashtml()" },
+    { label: "Aulas de Processing Gravadas em 2020", run: "aulasprocessing()" },
+  { label: "Aulas de P5 Gravadas em 2021", run: "aulasp5()" },
   { label: "Aula de sintaxe SVG", run: "videosvg()" },
   
 ]);
