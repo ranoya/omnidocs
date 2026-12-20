@@ -480,6 +480,14 @@ window.usandoomnigraph = function () {
   center("Usando o Omnigraph");
 }
 
+window.refp5js = function () {
+    if (!exist("Referência P5")) {
+        newidoc("https://p5js.org/reference/", "Referência P5", 1530, 960, -3900, 1110);
+    }
+
+    center("Referência P5");
+}
+
 
 window.regex = function () {
     newidoc('https://regexr.com/', 'Regexr');
