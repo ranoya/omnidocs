@@ -30,7 +30,24 @@ window.menu = function () {
         newidoc(`https://omnicode.vercel.app/canvas/poe.html?filtra=main&text=${t}&accent=${a}&muted=${m}&bg=${b}&panel-border=${pb}&win-header=${wh}&source=https://docs.google.com/spreadsheets/d/1K821gEs1HUvW4brTu_VRziZ6nr1wPvItNMQz5P3srtg/edit?gid=263245476#gid=263245476`, "Menu", 335, 556, 63, 68);
       }
 
-      setPan(0, 0);
+      center("Menu");
+}
+
+window.datablocks = function () {
+        localStorage.setItem('permamenu', 'aberto');
+        
+        let b = getcssv("--bg");
+        let t = getcssv("--text");
+        let a = getcssv("--accent");
+        let m = getcssv("--muted");
+        let pb = getcssv("--panel-border");
+        let wh = getcssv("--win-header");
+
+      if (!exist("Data Blocks")) {
+        newidoc(`https://omnicode.vercel.app/canvas/poe.html?filtra=Data Visual Code Blocks&text=${t}&accent=${a}&muted=${m}&bg=${b}&panel-border=${pb}&win-header=${wh}&source=https://docs.google.com/spreadsheets/d/1K821gEs1HUvW4brTu_VRziZ6nr1wPvItNMQz5P3srtg/edit?gid=263245476#gid=263245476`, "Data Blocks", 335, 556, 63, 68);
+      }
+
+      center("Data Blocks");
 }
 
 window.noteinstruct = function () {
@@ -149,7 +166,7 @@ window.exemplos = function () {
         newidoc(`https://omnicode.vercel.app/canvas/poe.html?filtra=&text=${t}&accent=${a}&muted=${m}&bg=${b}&panel-border=${pb}&win-header=${wh}&source=https://docs.google.com/spreadsheets/d/1K821gEs1HUvW4brTu_VRziZ6nr1wPvItNMQz5P3srtg/edit?gid=1599126170#gid=1599126170`, "Exemplos", 335, 556, -625, -317);
       }
 
-      setPan(0, 500);
+  center("Exemplos");
 }
 
 
@@ -767,7 +784,13 @@ window.legacy = function () {
 
 
 
+window.refp5js = function () {
+    if (!exist("Referência P5")) {
+        newidoc("https://p5js.org/reference/", "Referência P5", 1200, 750);
+    }
 
+    center("Referência P5");
+}
 
 
     // ESPECÍFICOS FORA DOS DEVS
@@ -1106,7 +1129,7 @@ supermenubar("CULTURA DE DADOS");
 
 
 registermenu(26, "MATERIAIS", [ 
-  { label: "EMENTA PPGDESIGN", run: "window.mementa()" },
+  { label: "EMENT: CULTURA DE DADOS", run: "window.mementa()" },
   { label: "BIBLIOGRAFIA", run: "window.openbibliografia()" },
   { label: "--" },
   { label: "WORKSHEET", run: "window.mworkshe()" },
@@ -1123,6 +1146,8 @@ registermenu(26, "MATERIAIS", [
   { label: 'DOCUMENTOS INTEGRADOS / DOCUMENTOS INTELIGENTES', run: "window.mdocsinteligentes()" },
   { label: 'ESTUDO DE CASO PNCA', run: "window.mpnca()" },
   { label: 'DADOS PNCA', run: "window.openpncadata()" },
+  { label: "--" },
+  { label: 'COLEÇÃO DE EXEMPLOS DE PROGRAMAÇÃO', run: "exemplos()" },
 ]);
 
 registermenu(111, "ARQUEOLOGIA", [ 
@@ -1140,7 +1165,10 @@ registermenu(111, "ARQUEOLOGIA", [
   { label: 'BORLAND PARADOX FOR WINDOWS', run: "window.paradoxw()" },
   { label: 'BORLAND PARADOX 4.5 FOR WINDOWS', run: "window.paradoxw45()" },
   { label: "--" },
-  { label: "WOLFRAM MATHEMATICA", run: "window.wmath()" }
+  { label: "WOLFRAM MATHEMATICA", run: "window.wmath()" },
+  { label: "--" },
+  { label: "AMBIENTES LEGADOS DE PROGRAMAÇÃO", run: "legacy()" }
+
 ]);
 
 window.tiposdedados = function () {
@@ -1352,7 +1380,7 @@ registermenu(435, "DATAVIZ", [
 
 window.openintertext = function () {
   if (!exist("Interactive Textbooks")) {
-    newidoc('https://slidelines.vercel.app/timelineh/?allblocks=true&timeheight=130&followbg=true&file=https://docs.google.com/spreadsheets/d/1Hja-7ozKTpcfhVX9sc3FkDH-NLj_RXllFIDTO8EIFV0/edit?gid=1530293118#gid=1530293118&theme=https://slidelines.vercel.app/styles/slidescomnormal.css', 'Interactive Textbooks')
+    newidoc('https://slidelines.vercel.app/timelineh/?allblocks=true&timeheight=130&followbg=true&file=https://docs.google.com/spreadsheets/d/1Hja-7ozKTpcfhVX9sc3FkDH-NLj_RXllFIDTO8EIFV0/edit?gid=1530293118#gid=1530293118&theme=https://slidelines.vercel.app/styles/slidescomnormal.css', 'Interactive Textbooks');
   }
   center("Interactive Textbooks");
 }
@@ -1364,19 +1392,25 @@ window.openintersci = function () {
 }
 window.openhipertese = function () {
   if (!exist("Tese em Hipertexto")) {
-    newidoc('https://namco.vercel.app/interfaces/?rom=TESE', 'Tese em Hipertexto')
+    newidoc('https://namco.vercel.app/interfaces/?rom=TESE', 'Tese em Hipertexto');
   }
   center("Tese em Hipertexto");
 }
+window.openhiperhandson = function () {
+  if (!exist("Hypertext Hands-On")) {
+    newidoc('https://namco.vercel.app/interfaces/?rom=HHO', 'Hypertext Hands-On');
+  }
+  center("Hypertext Hands-On");
+}
 window.openesctitadin = function () {
   if (!exist("A escrita dinâmica")) {
-    newidoc('https://www.ranoya.com/pt/publicacoesinterativas/?nomenu=true&temptheme=dctext', 'A escrita dinâmica')
+    newidoc('https://www.ranoya.com/pt/publicacoesinterativas/?nomenu=true&temptheme=dctext', 'A escrita dinâmica');
   }
   center("A escrita dinâmica");
 }
 window.openpubinterac = function () {
   if (!exist("Publicações Interativas")) {
-    newidoc('https://visse.vercel.app/v2-interactivefiction/?shadow=_allinteratext&bg=debe34&fg=ffffff&titulo=Livros%20e%20artigos%20cient%C3%ADficos%20interativos', 'Publicações Interativas')
+    newidoc('https://visse.vercel.app/v2-interactivefiction/?shadow=_allinteratext&bg=debe34&fg=ffffff&titulo=Livros%20e%20artigos%20cient%C3%ADficos%20interativos', 'Publicações Interativas');
   }
   center("Publicações Interativas");
 }
@@ -1386,6 +1420,7 @@ registermenu(510, "ESCRITA COM DADOS", [
   { label: "HIPERTEXTO: INTERACTIVE TEXTBOOKS", run: "window.openintertext()" },
   { label: "HIPERTEXTO: INTERACTIVE SCIENCES", run: "window.openintersci()" },
   { label: "--" },
+  { label: 'HYPERTEXT HANDS-ON (1989)', run: "window.openhiperhandson()" },
   { label: 'PRIMEIRA TESE EM HIPERTEXTO (1992)', run: "window.openhipertese()" },
   { label: "--" },
   { label: 'DASHBOARDS DE PESQUISA', run: "window.opendashs()" },
@@ -1480,14 +1515,21 @@ registermenu(722, "FERRAMENTAS", [
   { label: "--" },
   { label: "TIPOS DE DADOS", run: "window.tiposdedados()" },
   { label: "--" },
-  { label: 'NOTEBOOK DE PROGRAMAÇÃO CRIATIVA', run: "window.omninotebook()" }
+  { label: 'NOTEBOOK DE PROGRAMAÇÃO CRIATIVA', run: "window.omninotebook()" },
+  { label: "--" },
+  { label: 'AMBIENTES DE PROGRAMAÇÃO', run: "menu()" },
+  { label: 'VISUAL DATA BLOCKS', run: "datablocks()" }
   
 ]);
 
 registermenu(832, "CANVAS", [ 
+
+
   { label: "Limpa a tela", run: "removeall()" },
   { label: "LINHA DE COMANDO", run: "devmode()" },
   { label: "Anotações", run: "draw()" },
+  { label: "--" },
+  { label: "Documentações", run: "omnihelp()" },
   { label: "--" },
   { label: "Relógio", run: "togglerelogio()" },
   { label: "Mini Map", run: "window.toggleminimap()" },
