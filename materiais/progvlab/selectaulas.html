@@ -60,7 +60,7 @@ document.getElementById("nav_au").addEventListener("change",() => {
     // window.location.href=document.getElementById("nav_au").value;
 
         if (document.getElementById("nav_au").value) {
-            window.parent.location.href = document.getElementById("nav_au").value;
+            parent.postMessage('mudasite:' + document.getElementById("nav_au").value,'*')
         }
     }
 );
