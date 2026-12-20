@@ -1802,6 +1802,17 @@ window.exemploviz = function () {
   }, 2500);
 }
 
+window.aulasoutros = function () {
+  if (!exist("Aulas Online")) {
+
+    newidoc("https://slidelines.vercel.app/timelineh/?&filtra=githubpoet-&inverttopicos=true&startmiddle=true&startvisible=true&allblocks=true&pattern=true&allowverticalscroll=true&timeheight=110&followbg=true&file=https://docs.google.com/spreadsheets/d/1Hja-7ozKTpcfhVX9sc3FkDH-NLj_RXllFIDTO8EIFV0/edit?gid=958227439#gid=958227439&theme=https://slidelines.vercel.app/styles/pensadoresdc.css", "Aulas Online", 1530, 960, -2160, 2190);
+
+  }
+
+  center("Aulas Online");
+  
+}
+
 window.exemplodatainout = function () {
   code("https://omnidocs.vercel.app/livros/assets/codigojs/canvasdadosenvia.js", "Javascript", 604, 237, 335, -1500, "Saída de Dados");
   code("https://omnidocs.vercel.app/livros/assets/codigojs/canvasdadosrecebidos.js", "Javascript", 423, 200, 1112, -1850, "Entrada de Dados");
@@ -2138,7 +2149,10 @@ registermenu(330, "CODE", [
     { label: "--" },
     { label: "Dicionário HTML", run: "dicionariohtml()" },
     { label: "Dicionário CSS", run: "dicionariocss()" }, 
-    { label: "Exemplos", run: "exemplos()" }
+    { label: "Exemplos", run: "exemplos()" },
+    { label: "--" },
+    { label: "Aulas de Programação Online", run: "aulasoutros()"}
+
 ]);
 
 registermenu(390, "CANVAS", [
