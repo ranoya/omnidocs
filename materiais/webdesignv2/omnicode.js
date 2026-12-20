@@ -765,11 +765,11 @@ registermenu(315, "CANVAS", [
   { label: "Liga MiniMap", run: "miniMap()" },
   { label: "Desliga MiniMap", run: "noMiniMap()" },
   { label: "--" },
-  { label: "Anotações", run: "draw()" },
+  { label: "Anotações (F6)", run: "draw()" },
   { label: "--" },
-  { label: "Command Palette", run: "togglecommandpalette()" },
+  { label: "Command Palette (CTRL+/)", run: "togglecommandpalette()" },
   { label: "--" },
-  { label: "Linha de Comando", run: "devmode()" }
+  { label: "Linha de Comando (F3)", run: "devmode()" }
 
 ]);
 
