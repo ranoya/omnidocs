@@ -439,6 +439,16 @@ window.jupyter = function () {
   jupts++;
 }
 
+window.aulasoutros = function () {
+  if (!exist("Aulas Online")) {
+    newidoc("https://slidelines.vercel.app/timelineh/?&filtra=githubpoet-&inverttopicos=true&startmiddle=true&startvisible=true&allblocks=true&pattern=true&allowverticalscroll=true&timeheight=110&followbg=true&file=https://docs.google.com/spreadsheets/d/1Hja-7ozKTpcfhVX9sc3FkDH-NLj_RXllFIDTO8EIFV0/edit?gid=958227439#gid=958227439&theme=https://slidelines.vercel.app/styles/pensadoresdc.css", "Aulas Online", 870, 690);
+
+  }
+
+  center("Aulas Online");
+  
+}
+
 
 window.aulashtml = function () {
   if (!exist("Aulas HTML")) {
