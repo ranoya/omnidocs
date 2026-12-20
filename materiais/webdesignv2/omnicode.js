@@ -42,6 +42,23 @@ if (!exist("Visual Code Blocks")) {
   center("Visual Code Blocks");
 }
 
+window.programadisciplina = function () {
+  if (!exist("Programa")) {
+    newidoc("https://visse.vercel.app/v3-ementas/web.html?theme=original", "Programa");
+  }
+
+  center("Programa");
+}
+
+window.usosdaprogramacao = function () {
+
+  if (!exist("Usos da programação")) {
+    newidoc("https://slidelines.vercel.app/level/?filtra=_webdesign&s=start&allblocks=true&timeheight=100&followbg=true&file=https://docs.google.com/spreadsheets/d/1Hja-7ozKTpcfhVX9sc3FkDH-NLj_RXllFIDTO8EIFV0/edit?gid=16733655#gid=16733655&&theme=https://slidelines.vercel.app/styles/leveloptmizednormal.css", "Usos da programação");
+  }
+
+  center("Usos da programação");
+}
+
 window.noteinstruct = function () {
   if (!exist("Instruções")) {
     omninotebook("https://omnicode.vercel.app/notebook/creativecode.html", "Instruções");
@@ -731,6 +748,9 @@ registermenu(30, "PROGRAMAÇÃO", [
 
 registermenu(140, "REFERÊNCIAS", [ 
   
+  { label: 'Ementa / Plano de Aula', run: "programadisciplina()" },
+  { label: 'Usos da programação para profissionais de design', run: "usosdaprogramacao()" },
+  { label: "--" },
   { label: 'Programação Javascript para Designers', run: "pjd()" },
   { label: 'Codetour: Programação Orientada a Objetos', run: "poo()" },
   { label: "--" },
