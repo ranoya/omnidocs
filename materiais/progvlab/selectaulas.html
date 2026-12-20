@@ -24,7 +24,7 @@
         padding: 6px;
         padding-left: 16px;
         padding-right: 16px;
-        margin-right: 60px !important;
+        margin-right: 34px !important;
         margin-top: 4px;
     }
 
@@ -40,15 +40,18 @@
 
 
 <select id="nav_au">
+    <option>Aulas</option>
     <option>Dataviz com Observable</option>
     <option value="https://www.globo.com">P5.js</option>
 </select>
 
 <script>
 document.getElementById("nav_au").addEventListener("change",() => {
-    window.location.href=document.getElementById("nav_au").value;
+    // window.location.href=document.getElementById("nav_au").value;
 
-    window.parent.location.href = document.getElementById("nav_au").value;
+        if (document.getElementById("nav_au").value) {
+            window.parent.location.href = document.getElementById("nav_au").value;
+        }
     }
 );
 </script>
