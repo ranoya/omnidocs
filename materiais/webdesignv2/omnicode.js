@@ -9,10 +9,6 @@ let getcssv = function (v) {
     return getComputedStyle(document.documentElement).getPropertyValue(v).slice(1);
 }
 
-window.nomenu = function () {
-        localStorage.setItem('permamenu', 'desligado');
-        remove("Menu");
-}
 
 window.menu = function () {
         localStorage.setItem('permamenu', 'aberto');
@@ -427,6 +423,36 @@ window.jupyter = function () {
 }
 
 
+window.aulashtml = function () {
+  if (!exist("Aulas HTML")) {
+    newidoc("https://slidelines.vercel.app/timelineh/?allblocks=true&s=init&pattern=true&timelineheight=60px&startvisible=true&allowverticalscroll=true&timeheight=110&followbg=true&theme=https://slidelines.vercel.app/styles/aulas.css&file=https://docs.google.com/spreadsheets/d/1Hja-7ozKTpcfhVX9sc3FkDH-NLj_RXllFIDTO8EIFV0/edit#gid=855989680&", "Aulas HTML", 870, 690);
+
+  }
+
+  center("Aulas HTML");
+  
+}
+
+window.videosvg = function () {
+  if (!exist("Aulas SVG")) {
+    newidoc("https://www.youtube.com/embed/EZ_mN0gaibQ?si=NmgMwbKA3MPRqaUP", "Aula SVG", 1020, 570);
+
+  }
+
+  center("Aula SVG");
+  
+
+}
+
+window.usandoomnigraph = function () {
+  if (!exist("Usando o Omnigraph")) {
+    newidoc("https://www.youtube.com/embed/hs-UBRJyFKI?si=Z9eQaNc00TDPN5UF", "Usando o Omnigraph", 1020, 570);
+
+  }
+  
+  center("Usando o Omnigraph");
+}
+
 
 window.regex = function () {
     newidoc('https://regexr.com/', 'Regexr');
@@ -654,23 +680,7 @@ window.legacy = function () {
       center("Legacy");
 }
 
-window.poe = function () {
-  if (!exist("POE")) {
 
-    let b = getcssv("--bg");
-    let t = getcssv("--text");
-    let a = getcssv("--accent");
-    let m = getcssv("--muted");
-    let pb = getcssv("--panel-border");
-    let wh = getcssv("--win-header");
-
-    newidoc(`https://omnicode.vercel.app/canvas/poe.html?text=${t}&accent=${a}&muted=${m}&bg=${b}&panel-border=${pb}&win-header=${wh}&source=https://docs.google.com/spreadsheets/d/1K821gEs1HUvW4brTu_VRziZ6nr1wPvItNMQz5P3srtg/edit?gid=263245476#gid=263245476`, "POE");
-    widget("POE");
-    setPosition("POE", "60%", "50%", "20%", "20%");
-    lock("POE");
-  }
-
-}
 
 
   document.addEventListener('keydown', function (e) {
@@ -704,10 +714,6 @@ if (typeof localStorage.getItem('primeiroacesso') == 'undefined' || localStorage
   omnihelp();
 }
 
-if (localStorage.getItem('permamenu') != 'desligado') {
-  menu();
-}
-
 supermenubar("LABORATÓRIO VIRTUAL DE PROGRAMAÇÃO");
 
 registermenu(30, "PROGRAMAÇÃO", [ 
@@ -738,7 +744,16 @@ registermenu(140, "REFERÊNCIAS", [
 
 ]);
 
-registermenu(240, "CANVAS", [ 
+registermenu(240, "VÍDEOS", [ 
+  
+  { label: "Usando o Omnigraph (este ambiente)", run: "usandoomnigraph()" },
+  { label: "--" },
+  { label: "Aulas de Programação Web Gravadas (2021)", run: "aulashtml()" },
+  { label: "Aula de sintaxe SVG", run: "videosvg()" },
+  
+]);
+
+registermenu(315, "CANVAS", [ 
   
   { label: "Limpa a tela", run: "removeall()" },
   { label: "--" },
