@@ -2,7 +2,7 @@ devmode();
 ungroovy();
 inertia();
 setBackground("#e6ced6");
-setTheme("light");
+setTheme("rose pine dawn");
 
 
 
@@ -45,7 +45,15 @@ if (!exist("Visual Code Blocks")) {
 
 window.programadisciplina = function () {
   if (!exist("Programa")) {
-    newidoc("https://visse.vercel.app/v3-ementas/web.html?theme=original", "Programa");
+    newidoc("https://visse.vercel.app/v3-ementas/web.html?theme=and", "Programa");
+  }
+
+  center("Programa");
+}
+
+window.programadisciplinadgen = function () {
+  if (!exist("Programa")) {
+    newidoc("https://visse.vercel.app/v3-ementas/dgen.html?theme=and", "Programa");
   }
 
   center("Programa");
@@ -749,7 +757,8 @@ registermenu(30, "PROGRAMAÇÃO", [
 
 registermenu(140, "REFERÊNCIAS", [ 
   
-  { label: 'Ementa / Plano de Aula', run: "programadisciplina()" },
+  { label: 'Plano de Aula - Materiais das Mídias Computacionais', run: "programadisciplina()" },
+  { label: 'Plano de Aula - Design Generativo / Paramétrico', run: "programadisciplinadgen()" },
   { label: 'Usos da programação para profissionais de design', run: "usosdaprogramacao()" },
   { label: "--" },
   { label: 'Programação Javascript para Designers', run: "pjd()" },
