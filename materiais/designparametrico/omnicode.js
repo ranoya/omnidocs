@@ -3,8 +3,21 @@ ungroovy();
 inertia();
 setBackground("https://omnigraph.vercel.app/creativetile.png");
 setTheme("light");
-movingBackground(200, true);
+movingBackground(300, true);
 multicolor();
+
+let bg2complex = true;
+window.togglebgcomplex = function () {
+  if (bg2complex) {
+    setBackground("#b6dfcd");
+    bg2complex = false;
+    noMovingBackground();
+  } else {
+    bg2complex = true;
+    setBackground("https://omnigraph.vercel.app/creativetile.png");
+    movingBackground(300, true);
+  }
+}
 
 
 
@@ -912,6 +925,7 @@ registermenu(240, "MATERIAIS", [
 registermenu(330, "CANVAS", [ 
   
   { label: "Limpa a tela", run: "removeall()" },
+  { label: "Background com textura ON/OFF", run: "togglebgcomplex()" },
   { label: "--" },
   { label: "Transmissão da tela", run: "vdoninjashare()" },
   { label: "Lousa Digital Webdesign", run: "openlousa()" },
