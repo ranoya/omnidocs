@@ -2,8 +2,9 @@ devmode();
 ungroovy();
 inertia();
 setBackground("https://omnigraph.vercel.app/creativetile.png");
-setTheme("solarized-light");
+setTheme("light");
 movingBackground(200, true);
+multicolor();
 
 
 
