@@ -871,7 +871,7 @@ registermenu(140, "REFERÊNCIAS", [
 
 ]);
 
-registermenu(240, "VÍDEOS", [ 
+registermenu(240, "MATERIAIS", [ 
   
   { label: "Usando o Omnigraph (este ambiente)", run: "usandoomnigraph()" },
   { label: "--" },
@@ -880,12 +880,16 @@ registermenu(240, "VÍDEOS", [
   { label: "Aulas de P5 Gravadas em 2021", run: "aulasp5()" },
   { label: "Aula de sintaxe SVG", run: "videosvg()" },
   { label: "--" },
-  { label: "Aulas online de Outros Professores", run: "aulasoutros()" }
+  { label: "Aulas online de Outros Professores", run: "aulasoutros()" },
+  { label: "--" },
+  { label: "Painel da Evolução da Mídia Computacional", run: "loadscript('https://omnidocs.vercel.app/canvas/paraorestodenosimp.js')" },
+  { label: "História Material da Hipermídia", run: `if (!exist('Hipermídia/Hipertexto')) { newidoc('https://slidelines.vercel.app/timelineh/?allblocks=true&timeheight=110&followbg=true&file=https://docs.google.com/spreadsheets/d/1Hja-7ozKTpcfhVX9sc3FkDH-NLj_RXllFIDTO8EIFV0/edit?gid=1898658317#gid=1898658317&theme=https://slidelines.vercel.app/level/hypermedia.css', 'Hipermídia / Hipertexto'); center ('Hipermídia/Hipertexto'); }` },
+  { label: "História da Comunicação Digital e da Internet", run: `if (!exist('Comunicação Digital')) { newidoc('https://slidelines.vercel.app/timelineh/?allblocks=true&startmiddle=true&pattern=true&allowverticalscroll=true&timeheight=125&followbg=true&file=https://docs.google.com/spreadsheets/d/1Hja-7ozKTpcfhVX9sc3FkDH-NLj_RXllFIDTO8EIFV0/edit?gid=1461285437#gid=1461285437&theme=https://slidelines.vercel.app/level/altsmall.css', 'Hipermídia / Hipertexto'); center ('Comunicação Digital'); }` }
     
   
 ]);
 
-registermenu(315, "CANVAS", [ 
+registermenu(345, "CANVAS", [ 
   
   { label: "Limpa a tela", run: "removeall()" },
   { label: "--" },
