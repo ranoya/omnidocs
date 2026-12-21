@@ -4,6 +4,7 @@ multicolor();
 inertia();
 setBackground("#ddc642");
 devmode();
+miniMap();
 
 
       
@@ -996,14 +997,7 @@ window.openbibliografia = function () {
   center("Bibliografia Cultura de Dados");
 }
 
-let gsh = 0;
-window.mworkshe = function () {
-  
-    gsh++;
-    newidoc('https://sheets.new', 'Planilha ' + gsh);
-  
-    centerlastframe();
-}
+
 window.mementa = function () {
   if (!exist("Ementa")) {
     newidoc('https://visse.vercel.app/v3-ementas/dc.html?theme=dc&p=t', 'Ementa')
@@ -1140,8 +1134,6 @@ supermenubar("CULTURA DE DADOS");
 registermenu(26, "MATERIAIS", [ 
   { label: "EMENTA: CULTURA DE DADOS", run: "window.mementa()" },
   { label: "BIBLIOGRAFIA", run: "window.openbibliografia()" },
-  { label: "--" },
-  { label: "ABRIR NOVA PLANILHA", run: "window.mworkshe()" },
   { label: "--" },
   { label: 'SLIDES DA DISCIPLINA', run: "window.mslides()" },
   { label: 'SLIDES DA DISCIPLINA EM OUTRA JANELA', run: "window.mslidesblank()" },
