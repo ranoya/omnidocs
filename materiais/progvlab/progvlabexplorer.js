@@ -501,7 +501,7 @@ window.aulasp5 = function () {
 }
 
 window.openlousa = function () {
-  if (!exist("Lousa Digital")) {
+  if (exist("Lousa Digital")) {
     remove("Lousa Digital");
   }
   if (!exist("Lousa")) {
@@ -511,7 +511,7 @@ window.openlousa = function () {
 }
 
 window.lousa50 = function () {
-    if (!exist("Lousa")) {
+    if (exist("Lousa")) {
       remove("Lousa");
     }
     if (!exist("Lousa Digital")) {
@@ -524,7 +524,7 @@ window.lousa50 = function () {
 }
 
 window.openlousadgen = function () {
-  if (!exist("Lousa Digital")) {
+  if (exist("Lousa Digital")) {
     remove("Lousa Digital");
   }
   if (!exist("Lousa")) {
@@ -534,7 +534,7 @@ window.openlousadgen = function () {
 }
 
 window.lousa50dgen = function () {
-    if (!exist("Lousa")) {
+    if (exist("Lousa")) {
       remove("Lousa");
     }
     if (!exist("Lousa Digital")) {

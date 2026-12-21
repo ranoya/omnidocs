@@ -1052,7 +1052,7 @@ window.mpnca = function () {
   center("Estudo de Caso PNCA");
 }
 window.openlousa = function () {
-  if (!exist("Lousa Digital")) {
+  if (exist("Lousa Digital")) {
     remove("Lousa Digital");
   }
   if (!exist("Lousa")) {
@@ -1062,7 +1062,7 @@ window.openlousa = function () {
 }
 
 window.lousa50 = function () {
-    if (!exist("Lousa")) {
+    if (exist("Lousa")) {
       remove("Lousa");
     }
     if (!exist("Lousa Digital")) {
