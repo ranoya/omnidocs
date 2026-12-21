@@ -523,6 +523,29 @@ window.lousa50 = function () {
     lock("Lousa Digital");
 }
 
+window.openlousadgen = function () {
+  if (!exist("Lousa Digital")) {
+    remove("Lousa Digital");
+  }
+  if (!exist("Lousa")) {
+    newidoc('https://www.tldraw.com/f/6VJcD6pdyvyMdZ9VmK97S?d=v0.0.1403.827.page', 'Lousa')
+  }
+  center("Lousa");
+}
+
+window.lousa50dgen = function () {
+    if (!exist("Lousa")) {
+      remove("Lousa");
+    }
+    if (!exist("Lousa Digital")) {
+        newidoc("https://www.tldraw.com/f/6VJcD6pdyvyMdZ9VmK97S?d=v0.0.1403.827.page", "Lousa Digital", 1326, 765, -2251, -1059);
+    }
+    widget("Lousa Digital");
+    setPosition("Lousa Digital", "45%", "95%", 3, 40);
+    noMiniMap();
+    lock("Lousa Digital");
+}
+
 
 window.videosvg = function () {
   if (!exist("Aulas SVG")) {
@@ -859,8 +882,10 @@ registermenu(315, "CANVAS", [
   
   { label: "Limpa a tela", run: "removeall()" },
   { label: "--" },
-  { label: "Lousa Digital", run: "openlousa()" },
-  { label: "Lousa Digital em Primeiro Plano", run: "lousa50()" },
+  { label: "Lousa Digital Webdesign", run: "openlousa()" },
+  { label: "Lousa Digital Webdesign em Primeiro Plano", run: "lousa50()" },
+  { label: "Lousa Digital DGEN", run: "openlousadgen()" },
+  { label: "Lousa Digital DGEN em Primeiro Plano", run: "lousa50dgen()" },
   { label: "--" },
   { label: "Zoom 100%", run: "setZoom(1)" },
   { label: "Zoom 75%", run: "setZoom(.75)" },
