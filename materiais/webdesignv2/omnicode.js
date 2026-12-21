@@ -480,6 +480,14 @@ window.usandoomnigraph = function () {
   center("Usando o Omnigraph");
 }
 
+window.githubshifmann = function () {
+  if (!exist("Github for Poets")) {
+    newidoc("https://slidelines.vercel.app/timelineh/?filtra=githubpoet-&allblocks=true&s=1&pattern=true&timelineheight=60px&startvisible=true&allowverticalscroll=true&timeheight=110&followbg=true&theme=https://slidelines.vercel.app/styles/aulasfilter.css&file=https://docs.google.com/spreadsheets/d/1Hja-7ozKTpcfhVX9sc3FkDH-NLj_RXllFIDTO8EIFV0/edit?gid=958227439#gid=958227439", "Github for Poets", 870, 690)
+  }
+
+  center("Github for Poets");
+}
+
 window.refp5js = function () {
     if (!exist("Referência P5")) {
         newidoc("https://p5js.org/reference/", "Referência P5", 1530, 960, -3900, 1110);
@@ -782,6 +790,8 @@ registermenu(140, "REFERÊNCIAS", [
 registermenu(240, "VÍDEOS", [ 
   
   { label: "Usando o Omnigraph (este ambiente)", run: "usandoomnigraph()" },
+  { label: "--" },
+  { label: "Git e Github", run: "githubshifmann()" },
   { label: "--" },
   { label: "Aulas de Programação Web Gravadas (2021)", run: "aulashtml()" },
   { label: "Aula de sintaxe SVG", run: "videosvg()" },
