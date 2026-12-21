@@ -889,7 +889,7 @@ registermenu(240, "MATERIAIS", [
   
 ]);
 
-registermenu(345, "CANVAS", [ 
+registermenu(330, "CANVAS", [ 
   
   { label: "Limpa a tela", run: "removeall()" },
   { label: "--" },

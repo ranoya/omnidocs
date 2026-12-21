@@ -825,7 +825,7 @@ window.screensharenewwindow = function () {
   center("Professor");
 }
 
-registermenu(315, "CANVAS", [ 
+registermenu(330, "CANVAS", [ 
   
   { label: "Limpa a tela", run: "removeall()" },
   { label: "--" },
