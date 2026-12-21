@@ -1806,41 +1806,6 @@ window.ferramentas = function () {
     center("Ferramentas");
 }
 
-// Menu antigo desligado
-/*
-window.nomenu = function () {
-        localStorage.setItem('permamenu', 'desligado');
-        remove("Menu (F1)");
-}
-
-window.menu = function () {
-        localStorage.setItem('permamenu', 'aberto');
-        if (!exist("Menu (F1)")) {
-          run("Menu (F1)", "openmenu", {}, 250, 450, "80%", "5%");
-        }
-        widget("Menu (F1)");
-}
-
-document.addEventListener('keydown', function (e) {
-    if (e.key === 'F1' || e.keyCode == 112) {
-
-      e.cancelBubble = true;
-      e.cancelable = true;
-      e.stopPropagation();
-      e.preventDefault();
-      e.returnValue = false;
-
-      menu();
-    }
-});
-
-  
-if (typeof localStorage.getItem('firsttime') == 'undefined' || localStorage.getItem('firsttime') == null || localStorage.getItem('firsttime') == '' || localStorage.getItem('permamenu') == "aberto") {
-    localStorage.setItem('firsttime', "foi");
-    menu();
-}
-
-*/
 
 
 
@@ -1901,6 +1866,14 @@ registermenu(240, "RECURSOS", [
     
 ]);
 
+window.togglecommandpalette = function () {
+    if (!exist("Command")) {
+    window.commandpalette();
+    } else {
+    remove("Command");
+    }
+}
+
 registermenu(330, "CANVAS", [
     { label: "Limpa a tela", run: "removeall()" },
     { label: "--" },
@@ -1911,9 +1884,9 @@ registermenu(330, "CANVAS", [
     { label: "--" },
     { label: "Anotações", run: "draw()" },
     { label: "--" },
-    { label: "Command Palette", run: "window.poe()" },
+    { label: "Command Palette", run: "window.togglecommandpalette()" },
     { label: "--" },
-    { label: "Linha de Comando", run: "floatdevmode()" }
+    { label: "Linha de Comando", run: "devmode()" }
 ]);
 
 
