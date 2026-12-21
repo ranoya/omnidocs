@@ -996,12 +996,13 @@ window.openbibliografia = function () {
   center("Bibliografia Cultura de Dados");
 }
 
-
+let gsh = 0;
 window.mworkshe = function () {
-  if (!exist("Planilha")) {
-    newidoc('https://docs.google.com/spreadsheets/d/1XIIoqXWJ0UGKkrLwFreSmfcxPbNu2fyUvVNdDwBiprA/edit', 'Planilha')
-  }
-  center("Planilha");
+  
+    gsh++;
+    newidoc('https://sheets.new', 'Planilha ' + gsh);
+  
+    centerlastframe();
 }
 window.mementa = function () {
   if (!exist("Ementa")) {
@@ -1137,10 +1138,10 @@ supermenubar("CULTURA DE DADOS");
 
 
 registermenu(26, "MATERIAIS", [ 
-  { label: "EMENT: CULTURA DE DADOS", run: "window.mementa()" },
+  { label: "EMENTA: CULTURA DE DADOS", run: "window.mementa()" },
   { label: "BIBLIOGRAFIA", run: "window.openbibliografia()" },
   { label: "--" },
-  { label: "WORKSHEET", run: "window.mworkshe()" },
+  { label: "ABRIR NOVA PLANILHA", run: "window.mworkshe()" },
   { label: "--" },
   { label: 'SLIDES DA DISCIPLINA', run: "window.mslides()" },
   { label: 'SLIDES DA DISCIPLINA EM OUTRA JANELA', run: "window.mslidesblank()" },
@@ -1544,7 +1545,8 @@ registermenu(832, "CANVAS", [
   { label: "Documentações", run: "omnihelp()" },
   { label: "--" },
   { label: "Relógio", run: "togglerelogio()" },
-  { label: "Mini Map", run: "window.toggleminimap()" },
+  { label: "LIGA MINIMAP", run: "miniMap()" },
+  { label: "DESLIGA MINIMAP", run: "noMiniMap()" },
   { label: "--" },
   { label: "ZOOM 100%", run: "setZoom(1)" },
   { label: "ZOOM 65%", run: "setZoom(.65)" },
