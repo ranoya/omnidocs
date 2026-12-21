@@ -800,9 +800,30 @@ registermenu(240, "VÍDEOS", [
   
 ]);
 
+
+window.screenshare = function () {
+  if (!exist("Professor")) {
+    newidoc("https://vdo.ninja/?view=VWPJ6Jvd&codec=vp9&password=virtualab&label=ACME_Virtual_Lab", "Professor");
+  }
+
+  center("Professor");
+}
+
+window.screensharenewwindow = function () {
+  if (exist("Professor")) {
+    remove("Professor");
+  }
+  window.open("https://vdo.ninja/?view=VWPJ6Jvd&codec=vp9&password=virtualab&label=ACME_Virtual_Lab", "_blank");
+
+  center("Professor");
+}
+
 registermenu(315, "CANVAS", [ 
   
   { label: "Limpa a tela", run: "removeall()" },
+  { label: "--" },
+  { label: "Tela do Professor", run: "screenshare()" },
+  { label: "Tela do Professor em outra Janela", run: "screensharenewwindow()" },
   { label: "--" },
   { label: "Zoom 100%", run: "setZoom(1)" },
   { label: "Zoom 75%", run: "setZoom(.75)" },

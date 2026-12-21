@@ -2121,12 +2121,20 @@ registermenu(120, "BIBLIOGRAFIAS", [
     { label: "--" },
     { label: "Glossários", run: "window.glossarios()"},
 ]);
+
+window.vdoninjashare = function () {
+
+  window.open("https://vdo.ninja/?push=VWPJ6Jvd&hash=e0c4&quality=1&password=virtualab&label=ACME_Virtual_Lab", "_blank");
+
+  center("Professor");
+}
                                 
 registermenu(240, "RECURSOS", [
     { label: "Agenda", run: "window.agendas()" },
     { label: "Agendamento", run: "window.marcacaoagenda()" },
     { label: "Calendário Acadêmico e de Eventos", run: "window.calendario()" },
     { label: "--" },
+    { label: "Transmissão da tela", run: "vdoninjashare()" },
     { label: "Quadro D+C", run: "window.quadro()" },
     { label: "Quadro Futuro do Design", run: "window.quadrofuturo()" },
     { label: "Quadro Cultura de Dados", run: "window.quadrodata()" },

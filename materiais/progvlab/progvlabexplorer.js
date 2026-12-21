@@ -546,6 +546,13 @@ window.lousa50dgen = function () {
     lock("Lousa Digital");
 }
 
+window.vdoninjashare = function () {
+
+  window.open("https://vdo.ninja/?push=VWPJ6Jvd&hash=e0c4&quality=1&password=virtualab&label=ACME_Virtual_Lab", "_blank");
+
+  center("Professor");
+}
+
 
 window.videosvg = function () {
   if (!exist("Aulas SVG")) {
@@ -882,6 +889,7 @@ registermenu(315, "CANVAS", [
   
   { label: "Limpa a tela", run: "removeall()" },
   { label: "--" },
+  { label: "Transmissão da tela", run: "vdoninjashare()" },
   { label: "Lousa Digital Webdesign", run: "openlousa()" },
   { label: "Lousa Digital Webdesign em Primeiro Plano", run: "lousa50()" },
   { label: "Lousa Digital DGEN", run: "openlousadgen()" },
