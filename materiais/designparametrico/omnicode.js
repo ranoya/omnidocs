@@ -27,7 +27,7 @@ if (localStorage.getItem("bg2complex") == true || localStorage.getItem("bg2compl
 window.togglebgcomplex = function () {
   if (localStorage.getItem("bg2complex") == true || localStorage.getItem("bg2complex") == "true") {
 
-    localStorage.setItem("bg2complex", true);
+    localStorage.setItem("bg2complex", false);
     setBackground("https://omnigraph.vercel.app/creativetile.png");
     movingBackground(300, true);
     
@@ -36,7 +36,7 @@ window.togglebgcomplex = function () {
 
     
     setBackground("#b6dfcd");
-    localStorage.setItem("bg2complex", false);
+    localStorage.setItem("bg2complex", true);
     noMovingBackground();
     
   }
