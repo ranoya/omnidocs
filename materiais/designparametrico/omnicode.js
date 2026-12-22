@@ -8,27 +8,36 @@ multicolor();
 
 let bg2complex = true;
 
-if (localStorage.getItem("bgsimples")) {
-  setBackground("#b6dfcd");
-  bg2complex = false;
-} else {
+
+if (localStorage.getItem("bg2complex") == true || localStorage.getItem("bg2complex") == "true") {
+  
+  
   setBackground("https://omnigraph.vercel.app/creativetile.png");
   movingBackground(300, true);
-  bg2complex = true;
+  
+} else {
+  
+  setBackground("#b6dfcd");
+  
 }
 
 
 window.togglebgcomplex = function () {
-  if (bg2complex) {
+  if (localStorage.getItem("bg2complex") == true || localStorage.getItem("bg2complex") == "true") {
+
+    
     setBackground("#b6dfcd");
-    localStorage.setItem("bgsimples", true);
-    bg2complex = false;
+    localStorage.setItem("bg2complex", false);
     noMovingBackground();
+
+
   } else {
-    localStorage.setItem("bgsimples", false);
-    bg2complex = true;
+
+    
+    localStorage.setItem("bg2complex", true);
     setBackground("https://omnigraph.vercel.app/creativetile.png");
     movingBackground(300, true);
+    
   }
 }
 
