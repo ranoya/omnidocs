@@ -5,7 +5,13 @@ nodev();
 setBackground("#cecd90");
 
 
+window.usandoacmelabs = function () {
+  if (!exist("ACME Labs")) {
+    newidoc("https://www.youtube.com/embed/cZkq-EmGYpI?si=V2B9w1PTzSXc8oRa", "ACME Labs", 1020, 570);
+  }
 
+  center("ACME Labs");
+}
 
 window.mapaprojetos = function() {
     if (!exist("Projetos")) {

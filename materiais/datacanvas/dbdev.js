@@ -1488,6 +1488,7 @@ window.mvidsvg = function () {
 
 
 registermenu(651, "VÍDEOS", [ 
+  { label: "O que são os Laboratórios Virtuais", run: "usandoacmelabs()" },
   { label: "USANDO O OMNIGRAPH", run: "window.usandoomnigraph()" },
   { label: "--" },
   { label: "AULAS DE PROGRAMAÇÃO ONLINE", run: "window.aulasoutros()" },

@@ -515,6 +515,14 @@ window.aulasp5 = function () {
   
 }
 
+window.usandoacmelabs = function () {
+  if (!exist("ACME Labs")) {
+    newidoc("https://www.youtube.com/embed/cZkq-EmGYpI?si=V2B9w1PTzSXc8oRa", "ACME Labs", 1020, 570);
+  }
+
+  center("ACME Labs");
+}
+
 window.openlousa = function () {
   if (exist("Lousa Digital")) {
     remove("Lousa Digital");
@@ -906,6 +914,8 @@ window.historiacomunicacaodigital = function () {
 
 registermenu(240, "MATERIAIS", [ 
   
+  
+  { label: "O que são os Laboratórios Virtuais", run: "usandoacmelabs()" },
   { label: "Usando o Omnigraph (este ambiente)", run: "usandoomnigraph()" },
   { label: "--" },
   { label: "Aulas de Programação Web Gravadas em 2021", run: "aulashtml()" },
