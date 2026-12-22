@@ -6,6 +6,15 @@ setBackground("#d9afdb");
 devmode();
 
 
+window.usandoacmelabs = function () {
+  if (!exist("ACME Labs")) {
+    newidoc("https://www.youtube.com/embed/cZkq-EmGYpI?si=V2B9w1PTzSXc8oRa", "ACME Labs", 1020, 570);
+  }
+
+  center("ACME Labs");
+}
+
+
       
 let getcssv = function (v) {
     return getComputedStyle(document.documentElement).getPropertyValue(v).slice(1);
