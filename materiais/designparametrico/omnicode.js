@@ -243,7 +243,7 @@ window.exemplosweb = function () {
 
 window.exemplosdgen = function () {
   if (!exist("Exemplos Javascript, P5, D3 e SVG")) {
-    newidoc(`https://omnidocs.vercel.app/glossario/web.html?filtra=aula-dgen&titulo=Exemplos%20desenvolvido%20em%20aula&bg=${getcssv("--accent")}&fg=${getcssv("--bg")}`, "Exemplos Javascript, P5, D3 e SVG", 1110, 990, -3390, 990);
+    newidoc(`https://omnidocs.vercel.app/glossario/web.html?filtra=aula-dgen&titulo=Exemplos%20desenvolvido%20em%20aula&bg=03bba1&fg=ffffff`, "Exemplos Javascript, P5, D3 e SVG", 1110, 990, -3390, 990);
   }
 
   center("Exemplos Javascript, P5, D3 e SVG");
@@ -831,7 +831,6 @@ registermenu(140, "REFERÊNCIAS", [
   { label: "--" },
   { label: 'Livro Programação Javascript para Designers', run: "lpjd()" },
   { label: 'Codetour: Programação Orientada a Objetos', run: "poo()" },
-  { label: 'Referência de Programação em P5', run: "refp5js()" },
   { label: "--" },
   { label: 'Coleção de Exemplos', run: "exemplos()" },
   { label: 'Exemplos desenvolvidos em sala de aula', run: "exemplosdgen()" },
@@ -872,7 +871,7 @@ window.linguagenscompoetica = function () {
 
 
 window.vibecodingtexto1 = function () {
-  if (exist("Vibecoding - Leitura")) {
+  if (!exist("Vibecoding - Leitura")) {
     newidoc("https://www.ranoya.com/pt/textos/vibecoding.php?id=T025&temptheme=cleantext&nomenu=true", "Vibecoding - Leitura", 1205, 792);
   }
 
@@ -880,7 +879,7 @@ window.vibecodingtexto1 = function () {
 }
 
 window.vibecodingtexto2 = function () {
-  if (exist("Nos Tempos do Vibecoding")) {
+  if (!exist("Nos Tempos do Vibecoding")) {
     newidoc("https://booklines.vercel.app/pub/?titulo=O%20programar%20nos%20tempos%20do%20Vibe%20Coding&blink=O%20programar%20nos%20tempos%20do%20Vibe%20Coding&notebook=@ranoya/livrojavascript-17", "Nos Tempos do Vibecoding", 852, 796);
   }
 
@@ -888,7 +887,7 @@ window.vibecodingtexto2 = function () {
 }
 
 window.generativoimpresso = function () {
-  if (exist("Arte Generativa Impressa")) {
+  if (!exist("Arte Generativa Impressa")) {
     newidoc("https://omniboards.vercel.app/embed/?bg=03bba1&fg=444444&hl=FFFFFF&filtra=GENERATIVOIMPRESSO_QUADRO&limita=0", "Arte Generativa Impressa", 886, 773, 1513, 62);
   }
 
@@ -896,7 +895,7 @@ window.generativoimpresso = function () {
 }
 
 window.poeticascomputacionais = function () {
-  if (exist("Poéticas Computacionais")) {
+  if (!exist("Poéticas Computacionais")) {
     newidoc("https://omniboards.vercel.app/embed/?bg=bbd5d5&fg=444444&hl=FFFFFF&filtra=PO%C3%89TICACOMPUTACIONAL_QUADRO&limita=0", "Poéticas Computacionais", 886, 773, 1513, 62);
   }
 
@@ -904,7 +903,7 @@ window.poeticascomputacionais = function () {
 }
 
 window.pcdbr = function () {
-  if (exist("Processing Community Day Brasil")) {
+  if (!exist("Processing Community Day Brasil")) {
     newidoc("https://www.ranoya.com/pt/futuro/pcdtimelinecanvas.php", "Processing Community Day Brasil", 1351, 710);
   }
 
@@ -926,7 +925,7 @@ registermenu(240, "MATERIAIS", [
   { label: "O que são os Laboratórios Virtuais", run: "usandoacmelabs()" },
   { label: "Usando o Omnigraph (este ambiente)", run: "usandoomnigraph()" },
   { label: "--" },
-  { label: 'Materiais de aula', run: "lpjd()" },
+  { label: 'Materiais de aula', run: "pjd()" },
   { label: "Materiais das aulas de Processing em 2020", run: "originalprocessingclass()" },
   { label: "--" },
   { label: "Aulas de Processing Gravadas em 2020", run: "aulasprocessing()" },
