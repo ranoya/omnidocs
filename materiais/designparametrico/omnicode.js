@@ -256,6 +256,8 @@ window.lpjd = function () {
     newidoc("https://booklines.vercel.app/livros/javascript", "Livro PJD", 730, 1089, 114, -1078);
   }
 
+  center("Livro PJD");
+
 }
 
 window.pjd = function () {
@@ -827,7 +829,7 @@ registermenu(140, "REFERÊNCIAS", [
   { label: "--" },
   { label: 'Usos da programação para profissionais de design', run: "usosdaprogramacao()" },
   { label: "--" },
-  { label: 'Programação Javascript para Designers', run: "pjd()" },
+  { label: 'Livro Programação Javascript para Designers', run: "lpjd()" },
   { label: 'Codetour: Programação Orientada a Objetos', run: "poo()" },
   { label: 'Referência de Programação em P5', run: "refp5js()" },
   { label: "--" },
@@ -869,11 +871,63 @@ window.linguagenscompoetica = function () {
 }
 
 
+window.vibecodingtexto1 = function () {
+  if (exist("Vibecoding - Leitura")) {
+    newidoc("https://www.ranoya.com/pt/textos/vibecoding.php?id=T025&temptheme=cleantext&nomenu=true", "Vibecoding - Leitura", 1205, 792);
+  }
+
+  center("Vibecoding - Leitura");
+}
+
+window.vibecodingtexto2 = function () {
+  if (exist("Nos Tempos do Vibecoding")) {
+    newidoc("https://booklines.vercel.app/pub/?titulo=O%20programar%20nos%20tempos%20do%20Vibe%20Coding&blink=O%20programar%20nos%20tempos%20do%20Vibe%20Coding&notebook=@ranoya/livrojavascript-17", "Nos Tempos do Vibecoding", 852, 796);
+  }
+
+  center("Nos Tempos do Vibecoding");
+}
+
+window.generativoimpresso = function () {
+  if (exist("Arte Generativa Impressa")) {
+    newidoc("https://omniboards.vercel.app/embed/?bg=03bba1&fg=444444&hl=FFFFFF&filtra=GENERATIVOIMPRESSO_QUADRO&limita=0", "Arte Generativa Impressa", 886, 773, 1513, 62);
+  }
+
+  center("Arte Generativa Impressa");
+}
+
+window.poeticascomputacionais = function () {
+  if (exist("Poéticas Computacionais")) {
+    newidoc("https://omniboards.vercel.app/embed/?bg=bbd5d5&fg=444444&hl=FFFFFF&filtra=PO%C3%89TICACOMPUTACIONAL_QUADRO&limita=0", "Poéticas Computacionais", 886, 773, 1513, 62);
+  }
+
+  center("Poéticas Computacionais");
+}
+
+window.pcdbr = function () {
+  if (exist("Processing Community Day Brasil")) {
+    newidoc("https://www.ranoya.com/pt/futuro/pcdpapertimeline.php", "Processing Community Day Brasil", 1351, 710);
+  }
+
+  center("Processing Community Day Brasil");
+}
+
+window.originalprocessingclass = function () {
+
+  if (!exist("Processing Java")) {
+    newidoc("https://omnidocs.vercel.app/materiais/designgenerativo", "Processing Java", 927, 774);
+  }
+
+  center("Processing Java");
+}
+
 registermenu(240, "MATERIAIS", [ 
   
   
   { label: "O que são os Laboratórios Virtuais", run: "usandoacmelabs()" },
   { label: "Usando o Omnigraph (este ambiente)", run: "usandoomnigraph()" },
+  { label: "--" },
+  { label: 'Materiais de aula', run: "lpjd()" },
+  { label: "Materiais das aulas de Processing em 2020", run: "originalprocessingclass()" },
   { label: "--" },
   { label: "Aulas de Processing Gravadas em 2020", run: "aulasprocessing()" },
   { label: "Aulas de P5 Gravadas em 2021", run: "aulasp5()" },
@@ -881,13 +935,17 @@ registermenu(240, "MATERIAIS", [
   { label: "--" },
   { label: "Aulas online de Outros Professores", run: "aulasoutros()" },
   { label: "--" },
+  { label: "Posso usar IA para programar?", run: "vibecodingtexto1()" },
+  { label: "Programando nos tempos do Vibecoding", run: "vibecodingtexto2()" },
+  { label: "--" },
   { label: "Painel da Evolução da Mídia Computacional", run: `importarestodenos()` },
-  { label: "História da Arte Generativa", run: `historiaartegenerativa()` },
+  { label: "Pioneiros da Arte Generativa", run: `historiaartegenerativa()` },
   { label: "Poéticas Computacionais Contemporâneas", run: `poeticascontemporaneas()` },
-  { label: "Linguagens nas Poéticas Computacionais", run: `linguagenscompoetica()` }
+  { label: "Linguagens nas Poéticas Computacionais", run: `linguagenscompoetica()` },
+  { label: "Poéticas Computacionais", run: `poeticascomputacionais()` },
+  { label: "Arte Generativa Impressa", run: `generativoimpresso()` },
+  { label: "Palestras Processing Community Day Brasil 2021-2023", run: `pcdbr()` },
 
-    
-  
 ]);
 
 registermenu(330, "CANVAS", [ 
