@@ -6,14 +6,18 @@ setTheme("light");
 
 multicolor();
 
+let bg2complex = true;
+
 if (localStorage.getItem("bgsimples")) {
   setBackground("#b6dfcd");
+  bg2complex = false;
 } else {
   setBackground("https://omnigraph.vercel.app/creativetile.png");
   movingBackground(300, true);
+  bg2complex = true;
 }
 
-let bg2complex = true;
+
 window.togglebgcomplex = function () {
   if (bg2complex) {
     setBackground("#b6dfcd");

@@ -4,18 +4,20 @@ inertia();
 setBackground("#84a9dd");
 
 
-
+let bg2complex = false;
 
 if (localStorage.getItem("bgsimples")) {
   
 
   setBackground("https://omnifolio.vercel.app/portfolio/reticulit_2_1.png");
   movingBackground(300, true);
+  bg2complex = true;
 } else {
   setBackground("#84a9dd");
+  bg2complex = false;
 }
 
-let bg2complex = true;
+
 window.togglebgcomplex = function () {
   if (bg2complex) {
     setBackground("#84a9dd");
