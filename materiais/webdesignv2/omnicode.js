@@ -19,13 +19,17 @@ if (localStorage.getItem("bg2complex") == true || localStorage.getItem("bg2compl
 
 
 window.togglebgcomplex = function () {
-  if (localStorage.getItem("bg2complex")) {
+  if (localStorage.getItem("bg2complex") == true || localStorage.getItem("bg2complex") == "true") {
+
+    console.log(localStorage.getItem("bg2complex") == true || localStorage.getItem("bg2complex") == "true");
     setBackground("#84a9dd");
     localStorage.setItem("bg2complex", false);
     noMovingBackground();
 
     console.log("setou localStorage = " + localStorage.getItem("bg2complex"));
   } else {
+
+    console.log(localStorage.getItem("bg2complex") == true || localStorage.getItem("bg2complex") == "true");
     localStorage.setItem("bg2complex", true);
     setBackground("https://omnifolio.vercel.app/portfolio/reticulit_2_1.png");
     movingBackground(300, true);
