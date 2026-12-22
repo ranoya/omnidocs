@@ -8,7 +8,7 @@ console.log("localStorage = " + localStorage.getItem("bg2complex"));
 
 if (localStorage.getItem("bg2complex") == true || localStorage.getItem("bg2complex") == "true") {
   
-
+  console.log(localStorage.getItem("bg2complex") == true || localStorage.getItem("bg2complex") == "true");
   setBackground("https://omnifolio.vercel.app/portfolio/reticulit_2_1.png");
   movingBackground(300, true);
   console.log("Aplicou caracteristicas de localStorage = true");
