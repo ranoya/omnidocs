@@ -1,18 +1,27 @@
 devmode();
 ungroovy();
 inertia();
-setBackground("https://omnigraph.vercel.app/creativetile.png");
+
 setTheme("light");
-movingBackground(300, true);
+
 multicolor();
+
+if (localStorage.getItem("bgsimples")) {
+  setBackground("#b6dfcd");
+} else {
+  setBackground("https://omnigraph.vercel.app/creativetile.png");
+  movingBackground(300, true);
+}
 
 let bg2complex = true;
 window.togglebgcomplex = function () {
   if (bg2complex) {
     setBackground("#b6dfcd");
+    localStorage.setItem("bgsimples", true);
     bg2complex = false;
     noMovingBackground();
   } else {
+    localStorage.setItem("bgsimples", false);
     bg2complex = true;
     setBackground("https://omnigraph.vercel.app/creativetile.png");
     movingBackground(300, true);
@@ -896,7 +905,7 @@ window.generativoimpresso = function () {
 
 window.poeticascomputacionais = function () {
   if (!exist("Poéticas Computacionais")) {
-    newidoc("https://omniboards.vercel.app/embed/?bg=bbd5d5&fg=444444&hl=FFFFFF&filtra=PO%C3%89TICACOMPUTACIONAL_QUADRO&limita=0", "Poéticas Computacionais", 886, 773, 1513, 62);
+    newidoc("https://omniboards.vercel.app/embed/?bg=03bba1&fg=444444&hl=FFFFFF&filtra=PO%C3%89TICACOMPUTACIONAL_QUADRO&limita=0", "Poéticas Computacionais", 886, 773, 1513, 62);
   }
 
   center("Poéticas Computacionais");

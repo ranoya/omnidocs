@@ -25,7 +25,7 @@ window.menu = function () {
         newidoc(`https://omnicode.vercel.app/canvas/poe.html?filtra=main&text=${t}&accent=${a}&muted=${m}&bg=${b}&panel-border=${pb}&win-header=${wh}&source=https://docs.google.com/spreadsheets/d/1K821gEs1HUvW4brTu_VRziZ6nr1wPvItNMQz5P3srtg/edit?gid=263245476#gid=263245476`, "Menu", 335, 556, 63, 68);
       }
 
-      setPan(0, 0);
+      center("Menu");
 }
 
 window.visualcodeblocks = function () {
@@ -186,7 +186,7 @@ window.exemplos = function () {
         newidoc(`https://omnicode.vercel.app/canvas/poe.html?filtra=&text=${t}&accent=${a}&muted=${m}&bg=${b}&panel-border=${pb}&win-header=${wh}&source=https://docs.google.com/spreadsheets/d/1K821gEs1HUvW4brTu_VRziZ6nr1wPvItNMQz5P3srtg/edit?gid=1599126170#gid=1599126170`, "Exemplos", 335, 556, -625, -317);
       }
 
-      setPan(0, 500);
+      center("Exemplos");
 }
 
 window.omnihelp = function () {
@@ -501,22 +501,23 @@ window.aulasp5 = function () {
 }
 
 window.openlousa = function () {
-  if (exist("Lousa Digital")) {
-    remove("Lousa Digital");
+  if (exist("Lousa Digital Web")) {
+    remove("Lousa Digital Web");
   }
-  if (!exist("Lousa")) {
-    newidoc('https://www.tldraw.com/f/AYCjFayEVhgzvrg6wIVA_?d=v0.0.1403.827.page', 'Lousa')
+  if (!exist("Lousa Web")) {
+    newidoc('https://www.tldraw.com/f/AYCjFayEVhgzvrg6wIVA_?d=v0.0.1403.827.page', 'Lousa Web')
   }
-  center("Lousa");
+  center("Lousa Web");
 }
 
 window.lousa50 = function () {
-    if (exist("Lousa")) {
-      remove("Lousa");
+    if (exist("Lousa Web")) {
+      remove("Lousa Web");
     }
-    if (!exist("Lousa Digital")) {
-        newidoc("https://www.tldraw.com/f/AYCjFayEVhgzvrg6wIVA_?d=v0.0.1403.827.page", "Lousa Digital", 1326, 765, -2251, -1059);
+    if (exist("Lousa Digital")) {
+      remove("Lousa Digital");
     }
+    newidoc("https://www.tldraw.com/f/AYCjFayEVhgzvrg6wIVA_?d=v0.0.1403.827.page", "Lousa Digital", 1326, 765, -2251, -1059);
     widget("Lousa Digital");
     setPosition("Lousa Digital", "45%", "95%", 3, 40);
     noMiniMap();
@@ -524,22 +525,23 @@ window.lousa50 = function () {
 }
 
 window.openlousadgen = function () {
-  if (exist("Lousa Digital")) {
-    remove("Lousa Digital");
+  if (exist("Lousa Digital DGEN")) {
+    remove("Lousa Digital DGEN");
   }
-  if (!exist("Lousa")) {
-    newidoc('https://www.tldraw.com/f/6VJcD6pdyvyMdZ9VmK97S?d=v0.0.1403.827.page', 'Lousa')
+  if (!exist("Lousa DGEN")) {
+    newidoc('https://www.tldraw.com/f/6VJcD6pdyvyMdZ9VmK97S?d=v0.0.1403.827.page', 'Lousa DGEN')
   }
-  center("Lousa");
+  center("Lousa DGEN");
 }
 
 window.lousa50dgen = function () {
-    if (exist("Lousa")) {
-      remove("Lousa");
+    if (exist("Lousa DGEN")) {
+      remove("Lousa DGEN");
     }
-    if (!exist("Lousa Digital")) {
-        newidoc("https://www.tldraw.com/f/6VJcD6pdyvyMdZ9VmK97S?d=v0.0.1403.827.page", "Lousa Digital", 1326, 765, -2251, -1059);
+    if (exist("Lousa Digital")) {
+      remove("Lousa Digital");  
     }
+    newidoc("https://www.tldraw.com/f/6VJcD6pdyvyMdZ9VmK97S?d=v0.0.1403.827.page", "Lousa Digital", 1326, 765, -2251, -1059);
     widget("Lousa Digital");
     setPosition("Lousa Digital", "45%", "95%", 3, 40);
     noMiniMap();
@@ -865,7 +867,7 @@ registermenu(140, "REFERÊNCIAS", [
   { label: "--" },
   { label: 'Usos da programação para profissionais de design', run: "usosdaprogramacao()" },
   { label: "--" },
-  { label: 'Livro Programação Javascript para Designers', run: "pjd()" },
+  { label: 'Livro Programação Javascript para Designers', run: "lpjd()" },
   { label: 'Codetour: Programação Orientada a Objetos', run: "poo()" },
   { label: 'Referência de Programação em P5', run: "refp5js()" },
   { label: "--" },
@@ -941,16 +943,32 @@ window.vibecodingtexto2 = function () {
 }
 
 window.generativoimpresso = function () {
+
+  let b = getcssv("--bg");
+  let t = getcssv("--text");
+  let a = getcssv("--accent");
+  let m = getcssv("--muted");
+  let pb = getcssv("--panel-border");
+  let wh = getcssv("--win-header");
+  
   if (!exist("Arte Generativa Impressa")) {
-    newidoc("https://omniboards.vercel.app/embed/?bg=03bba1&fg=444444&hl=FFFFFF&filtra=GENERATIVOIMPRESSO_QUADRO&limita=0", "Arte Generativa Impressa", 886, 773, 1513, 62);
+    newidoc(`https://omniboards.vercel.app/embed/?bg=${a}&fg=444444&hl=${b}&filtra=GENERATIVOIMPRESSO_QUADRO&limita=0", "Arte Generativa Impressa`, 886, 773, 1513, 62);
   }
 
   center("Arte Generativa Impressa");
 }
 
 window.poeticascomputacionais = function () {
+
+  let b = getcssv("--bg");
+  let t = getcssv("--text");
+  let a = getcssv("--accent");
+  let m = getcssv("--muted");
+  let pb = getcssv("--panel-border");
+  let wh = getcssv("--win-header");
+
   if (!exist("Poéticas Computacionais")) {
-    newidoc("https://omniboards.vercel.app/embed/?bg=bbd5d5&fg=444444&hl=FFFFFF&filtra=PO%C3%89TICACOMPUTACIONAL_QUADRO&limita=0", "Poéticas Computacionais", 886, 773, 1513, 62);
+    newidoc(`https://omniboards.vercel.app/embed/?bg=${a}&fg=444444&hl=${b}&filtra=PO%C3%89TICACOMPUTACIONAL_QUADRO&limita=0`, "Poéticas Computacionais", 886, 773, 1513, 62);
   }
 
   center("Poéticas Computacionais");
@@ -978,7 +996,7 @@ registermenu(240, "MATERIAIS", [
   { label: "O que são os Laboratórios Virtuais", run: "usandoacmelabs()" },
   { label: "Usando o Omnigraph (este ambiente)", run: "usandoomnigraph()" },
   { label: "--" },
-  { label: 'Livro aberto de Programação Javascript para Designers', run: "lpjd()" },
+  { label: 'Livro aberto de Programação Javascript para Designers', run: "pjd()" },
   { label: "Materiais das aulas de Processing em 2020", run: "originalprocessingclass()" },
   { label: "--" },
   { label: "Aulas de Programação Web Gravadas em 2021", run: "aulashtml()" },
