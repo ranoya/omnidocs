@@ -5,6 +5,32 @@ setBackground("#84a9dd");
 
 
 
+
+if (localStorage.getItem("bgsimples")) {
+  
+
+  setBackground("https://omnifolio.vercel.app/portfolio/reticulit_2_1.png");
+  movingBackground(300, true);
+} else {
+  setBackground("#84a9dd");
+}
+
+let bg2complex = true;
+window.togglebgcomplex = function () {
+  if (bg2complex) {
+    setBackground("#84a9dd");
+    localStorage.setItem("bgsimples", false);
+    bg2complex = false;
+    noMovingBackground();
+  } else {
+    localStorage.setItem("bgsimples", true);
+    bg2complex = true;
+    setBackground("https://omnifolio.vercel.app/portfolio/reticulit_2_1.png");
+    movingBackground(300, true);
+  }
+}
+
+
 let getcssv = function (v) {
     return getComputedStyle(document.documentElement).getPropertyValue(v).slice(1);
 }
@@ -855,6 +881,7 @@ window.screensharenewwindow = function () {
 registermenu(330, "CANVAS", [ 
   
   { label: "Limpa a tela", run: "removeall()" },
+  { label: "Background com textura ON/OFF", run: "togglebgcomplex()" },
   { label: "--" },
   { label: "Tela do Professor", run: "screenshare()" },
   { label: "Tela do Professor em outra Janela", run: "screensharenewwindow()" },
