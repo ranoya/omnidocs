@@ -11,13 +11,15 @@ let bg2complex = true;
 
 if (localStorage.getItem("bg2complex") == true || localStorage.getItem("bg2complex") == "true") {
   
+  setBackground("#b6dfcd"); 
   
-  setBackground("https://omnigraph.vercel.app/creativetile.png");
-  movingBackground(300, true);
   
 } else {
+
   
-  setBackground("#b6dfcd");
+
+  setBackground("https://omnigraph.vercel.app/creativetile.png");
+  movingBackground(300, true);
   
 }
 
@@ -25,18 +27,17 @@ if (localStorage.getItem("bg2complex") == true || localStorage.getItem("bg2compl
 window.togglebgcomplex = function () {
   if (localStorage.getItem("bg2complex") == true || localStorage.getItem("bg2complex") == "true") {
 
+    localStorage.setItem("bg2complex", true);
+    setBackground("https://omnigraph.vercel.app/creativetile.png");
+    movingBackground(300, true);
     
-    setBackground("#b6dfcd");
-    localStorage.setItem("bg2complex", false);
-    noMovingBackground();
-
 
   } else {
 
     
-    localStorage.setItem("bg2complex", true);
-    setBackground("https://omnigraph.vercel.app/creativetile.png");
-    movingBackground(300, true);
+    setBackground("#b6dfcd");
+    localStorage.setItem("bg2complex", false);
+    noMovingBackground();
     
   }
 }
