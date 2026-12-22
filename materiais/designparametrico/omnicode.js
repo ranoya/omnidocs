@@ -905,7 +905,7 @@ window.poeticascomputacionais = function () {
 
 window.pcdbr = function () {
   if (exist("Processing Community Day Brasil")) {
-    newidoc("https://www.ranoya.com/pt/futuro/pcdpapertimeline.php", "Processing Community Day Brasil", 1351, 710);
+    newidoc("https://www.ranoya.com/pt/futuro/pcdtimelinecanvas.php", "Processing Community Day Brasil", 1351, 710);
   }
 
   center("Processing Community Day Brasil");
