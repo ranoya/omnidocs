@@ -6,7 +6,7 @@ setBackground("#84a9dd");
 
 console.log("localStorage = " + localStorage.getItem("bg2complex"));
 
-if (localStorage.getItem("bg2complex")) {
+if (localStorage.getItem("bg2complex") == true || localStorage.getItem("bg2complex") == "true") {
   
 
   setBackground("https://omnifolio.vercel.app/portfolio/reticulit_2_1.png");
