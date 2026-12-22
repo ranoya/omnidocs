@@ -6,15 +6,21 @@ setBackground("#84a9dd");
 
 let bg2complex = false;
 
+console.log("bg2complex = " + bg2complex + " | " + "localStorage = " + localStorage.getItem("bgsimples"));
+
 if (localStorage.getItem("bgsimples")) {
   
 
   setBackground("https://omnifolio.vercel.app/portfolio/reticulit_2_1.png");
   movingBackground(300, true);
   bg2complex = true;
+
+  console.log("Aplicou caracteristicas de localStorage = true");
 } else {
   setBackground("#84a9dd");
   bg2complex = false;
+
+  console.log("Aplicou caracteristicas de localStorage = false");
 }
 
 
@@ -24,11 +30,15 @@ window.togglebgcomplex = function () {
     localStorage.setItem("bgsimples", false);
     bg2complex = false;
     noMovingBackground();
+
+    console.log("setou bg2complex = " + bg2complex + " | " + "localStorage = " + localStorage.getItem("bgsimples"));
   } else {
     localStorage.setItem("bgsimples", true);
     bg2complex = true;
     setBackground("https://omnifolio.vercel.app/portfolio/reticulit_2_1.png");
     movingBackground(300, true);
+
+    console.log("setou bg2complex = " + bg2complex + " | " + "localStorage = " + localStorage.getItem("bgsimples"));
   }
 }
 
