@@ -40,7 +40,7 @@ window.menu = function () {
         newidoc(`https://omnicode.vercel.app/canvas/poe.html?filtra=main&text=${t}&accent=${a}&muted=${m}&bg=${b}&panel-border=${pb}&win-header=${wh}&source=https://docs.google.com/spreadsheets/d/1K821gEs1HUvW4brTu_VRziZ6nr1wPvItNMQz5P3srtg/edit?gid=263245476#gid=263245476`, "Menu", 335, 556, 63, 68);
       }
 
-      setPan(0, 0);
+    center("Menu");
 }
 
 window.visualcodeblocks = function () {
@@ -58,17 +58,10 @@ if (!exist("Visual Code Blocks")) {
   center("Visual Code Blocks");
 }
 
-window.programadisciplina = function () {
-  if (!exist("Programa")) {
-    newidoc("https://visse.vercel.app/v3-ementas/web.html?theme=and", "Programa");
-  }
-
-  center("Programa");
-}
 
 window.programadisciplinadgen = function () {
   if (!exist("Programa")) {
-    newidoc("https://visse.vercel.app/v3-ementas/dgen.html?theme=and", "Programa");
+    newidoc("https://visse.vercel.app/v3-ementas/dgen.html?theme=original", "Programa");
   }
 
   center("Programa");
@@ -201,7 +194,7 @@ window.exemplos = function () {
         newidoc(`https://omnicode.vercel.app/canvas/poe.html?filtra=&text=${t}&accent=${a}&muted=${m}&bg=${b}&panel-border=${pb}&win-header=${wh}&source=https://docs.google.com/spreadsheets/d/1K821gEs1HUvW4brTu_VRziZ6nr1wPvItNMQz5P3srtg/edit?gid=1599126170#gid=1599126170`, "Exemplos", 335, 556, -625, -317);
       }
 
-      setPan(0, 500);
+      center("Exemplos");
 }
 
 window.omnihelp = function () {
@@ -523,51 +516,6 @@ window.usandoacmelabs = function () {
   center("ACME Labs");
 }
 
-window.openlousa = function () {
-  if (exist("Lousa Digital")) {
-    remove("Lousa Digital");
-  }
-  if (!exist("Lousa")) {
-    newidoc('https://www.tldraw.com/f/AYCjFayEVhgzvrg6wIVA_?d=v0.0.1403.827.page', 'Lousa')
-  }
-  center("Lousa");
-}
-
-window.lousa50 = function () {
-    if (exist("Lousa")) {
-      remove("Lousa");
-    }
-    if (!exist("Lousa Digital")) {
-        newidoc("https://www.tldraw.com/f/AYCjFayEVhgzvrg6wIVA_?d=v0.0.1403.827.page", "Lousa Digital", 1326, 765, -2251, -1059);
-    }
-    widget("Lousa Digital");
-    setPosition("Lousa Digital", "45%", "95%", 3, 40);
-    noMiniMap();
-    lock("Lousa Digital");
-}
-
-window.openlousadgen = function () {
-  if (exist("Lousa Digital")) {
-    remove("Lousa Digital");
-  }
-  if (!exist("Lousa")) {
-    newidoc('https://www.tldraw.com/f/6VJcD6pdyvyMdZ9VmK97S?d=v0.0.1403.827.page', 'Lousa')
-  }
-  center("Lousa");
-}
-
-window.lousa50dgen = function () {
-    if (exist("Lousa")) {
-      remove("Lousa");
-    }
-    if (!exist("Lousa Digital")) {
-        newidoc("https://www.tldraw.com/f/6VJcD6pdyvyMdZ9VmK97S?d=v0.0.1403.827.page", "Lousa Digital", 1326, 765, -2251, -1059);
-    }
-    widget("Lousa Digital");
-    setPosition("Lousa Digital", "45%", "95%", 3, 40);
-    noMiniMap();
-    lock("Lousa Digital");
-}
 
 window.vdoninjashare = function () {
 
@@ -875,7 +823,6 @@ registermenu(30, "PROGRAMAÇÃO", [
 
 registermenu(140, "REFERÊNCIAS", [ 
   
-  { label: 'Plano de Aula - Materiais das Mídias Computacionais', run: "programadisciplina()" },
   { label: 'Plano de Aula - Design Generativo / Paramétrico', run: "programadisciplinadgen()" },
   { label: "--" },
   { label: 'Usos da programação para profissionais de design', run: "usosdaprogramacao()" },
@@ -885,10 +832,9 @@ registermenu(140, "REFERÊNCIAS", [
   { label: 'Referência de Programação em P5', run: "refp5js()" },
   { label: "--" },
   { label: 'Coleção de Exemplos', run: "exemplos()" },
-  { label: 'Exemplos desenvolvidos em sala de aula', run: "exemplosweb()" },
+  { label: 'Exemplos desenvolvidos em sala de aula', run: "exemplosdgen()" },
   { label: "--" },
-  { label: "Dicionário de HTML", run: "dicionariohtml()" },
-  { label: "Dicionário CSS", run: "dicionariocss()" },
+  { label: "Documentação de P5", run: "refp5js()" },
   { label: "--" },
   { label: "Documentações das ferramentas do laboratório", run: "omnihelp()" },
 
@@ -898,19 +844,30 @@ window.importarestodenos = function () {
   loadscript("https://omnidocs.vercel.app/canvas/paraorestodenosimp.js");
 }
 
-window.hipermidiahipertexto = function () {
-  if (!exist("Hipermídia/Hipertexto")) {
-    newidoc("https://slidelines.vercel.app/timelineh/?allblocks=true&timeheight=110&followbg=true&file=https://docs.google.com/spreadsheets/d/1Hja-7ozKTpcfhVX9sc3FkDH-NLj_RXllFIDTO8EIFV0/edit?gid=1898658317#gid=1898658317&theme=https://slidelines.vercel.app/level/hypermedia.css", "Hipermídia / Hipertexto");
+window.historiaartegenerativa = function () {
+  if (!exist("História da Arte Generativa")) {
+    newidoc("https://slidelines.vercel.app/timelineh/?allblocks=true&startvisible=true&allowverticalscroll=true&followbg=true&timeheight=190&file=https://docs.google.com/spreadsheets/d/1Hja-7ozKTpcfhVX9sc3FkDH-NLj_RXllFIDTO8EIFV0/edit#gid=1569220645&theme=https://slidelines.vercel.app/level/arte.css", "História da Arte Generativa", 1020, 850);
   }
-  center("Hipermídia/Hipertexto");
+
+  center("História da Arte Generativa");
 }
 
-window.historiacomunicacaodigital = function () {
-  if (!exist("Comunicação Digital")) {
-    newidoc("https://slidelines.vercel.app/timelineh/?allblocks=true&startmiddle=true&pattern=true&allowverticalscroll=true&timeheight=125&followbg=true&file=https://docs.google.com/spreadsheets/d/1Hja-7ozKTpcfhVX9sc3FkDH-NLj_RXllFIDTO8EIFV0/edit?gid=1461285437#gid=1461285437&theme=https://slidelines.vercel.app/level/altsmall.css", "Hipermídia / Hipertexto");
+window.poeticascontemporaneas = function () {
+  if (!exist("Poéticas Computacionais Contemporâneas")) {
+    newidoc("https://slidelines.vercel.app/level/?s=init&followbg=true&file=https://docs.google.com/spreadsheets/d/1Hja-7ozKTpcfhVX9sc3FkDH-NLj_RXllFIDTO8EIFV0/edit?gid=1083358699#gid=1083358699&theme=https://slidelines.vercel.app/styles/minifit.css", "Poéticas Computacionais Contemporâneas", 1020, 850);
   }
-  center ("Comunicação Digital"); 
+
+  center("Poéticas Computacionais Contemporâneas");
 }
+
+window.linguagenscompoetica = function () {
+  if (!exist("Linguagens das Poéticas Computacionais")) {
+    newidoc("https://slidelines.vercel.app/khan/?bg=D40086&hg=E6169A&fg=7B305F&mark=FF6200&materiais=https://docs.google.com/spreadsheets/d/1Hja-7ozKTpcfhVX9sc3FkDH-NLj_RXllFIDTO8EIFV0/edit?gid=343860376#gid=343860376", "Linguagens das Poéticas Computacionais", 1020, 850);
+  }
+
+  center("Linguagens das Poéticas Computacionais");
+}
+
 
 registermenu(240, "MATERIAIS", [ 
   
@@ -918,7 +875,6 @@ registermenu(240, "MATERIAIS", [
   { label: "O que são os Laboratórios Virtuais", run: "usandoacmelabs()" },
   { label: "Usando o Omnigraph (este ambiente)", run: "usandoomnigraph()" },
   { label: "--" },
-  { label: "Aulas de Programação Web Gravadas em 2021", run: "aulashtml()" },
   { label: "Aulas de Processing Gravadas em 2020", run: "aulasprocessing()" },
   { label: "Aulas de P5 Gravadas em 2021", run: "aulasp5()" },
   { label: "Aula de sintaxe SVG", run: "videosvg()" },
@@ -926,8 +882,10 @@ registermenu(240, "MATERIAIS", [
   { label: "Aulas online de Outros Professores", run: "aulasoutros()" },
   { label: "--" },
   { label: "Painel da Evolução da Mídia Computacional", run: `importarestodenos()` },
-  { label: "História Material da Hipermídia", run: `hipermidiahipertexto()` },
-  { label: "História da Comunicação Digital e da Internet", run: `historiacomunicacaodigital()` }
+  { label: "História da Arte Generativa", run: `historiaartegenerativa()` },
+  { label: "Poéticas Computacionais Contemporâneas", run: `poeticascontemporaneas()` },
+  { label: "Linguagens nas Poéticas Computacionais", run: `linguagenscompoetica()` }
+
     
   
 ]);
@@ -938,10 +896,6 @@ registermenu(330, "CANVAS", [
   { label: "Background com textura ON/OFF", run: "togglebgcomplex()" },
   { label: "--" },
   { label: "Transmissão da tela", run: "vdoninjashare()" },
-  { label: "Lousa Digital Webdesign", run: "openlousa()" },
-  { label: "Lousa Digital Webdesign em Primeiro Plano", run: "lousa50()" },
-  { label: "Lousa Digital DGEN", run: "openlousadgen()" },
-  { label: "Lousa Digital DGEN em Primeiro Plano", run: "lousa50dgen()" },
   { label: "--" },
   { label: "Zoom 100%", run: "setZoom(1)" },
   { label: "Zoom 75%", run: "setZoom(.75)" },
