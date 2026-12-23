@@ -1768,53 +1768,14 @@ window.refp5js = function () {
     center("Referência P5");
 }
 
-window.documentacao_codeblocks = function () {
-  if (!exist("Documentação Visual Code Blocks")) {
-    omninotebook("https://omnicode.vercel.app/notebook/documentacao_codeblocks.html", "Documentação Visual Code Blocks");
-  }
-  center("Documentação Visual Code Blocks");
+window.dadoseditor = function () {
+  window.code("https://omnicode.vercel.app/examples/dadosdetestejson_code.js", "js");
+  centerlastframe();
 }
 
-window.documentacao_codeblocksnocanvas = function () {
-  if (!exist("Usando Visual Code Blocks")) {
-    omninotebook("https://omnicode.vercel.app/canvas/codeblocksnocavas.html", "Usando Visual Code Blocks");
-  }
-  center("Usando Visual Code Blocks");
-}
-
-window.noteinstruct = function () {
-  if (!exist("Instruções")) {
-    omninotebook("https://omnicode.vercel.app/notebook/creativecode.html", "Instruções");
-  }
-  center("Instruções");
-  /* newidoc(`https://omnicode.vercel.app/notebook/?temptheme=${localStorage.getItem('infcanvas:theme')}&load=https://omnicode.vercel.app/notebook/creativecode.html`, "Instruções"); */
-}
-
-window.about = function () {
-  if (!exist("Sobre")) {
-    omninotebook("https://omnicode.vercel.app/canvas/sobrecanvas.html", "Sobre");
-  }
-  center("Sobre");
-  /*
-  newidoc(`https://omnicode.vercel.app/notebook/?temptheme=${localStorage.getItem('infcanvas:theme')}&load=https://omnicode.vercel.app/canvas/sobrecanvas.html`, "Sobre"); */
-  
-}
-
-window.notedb = function () {
-  if (!exist("Instruções SQL")) {
-    omninotebook("https://omnicode.vercel.app/canvas/sql.html", "Instruções SQL");
-  }
-  center("Instruções SQL");
-  /* newidoc(`https://omnicode.vercel.app/notebook/?temptheme=${localStorage.getItem('infcanvas:theme')}&load=https://omnicode.vercel.app/canvas/sql.html`, "Instruções"); */
-}
-
-window.notedatat = function () {
-  if (!exist("Instruções DATAT")) {
-    omninotebook("https://omnicode.vercel.app/canvas/sobredatat.html", "Instruções DATAT");
-  }
-  center("Instruções DATAT");
-  /*
-  newidoc(`https://omnicode.vercel.app/notebook/?temptheme=${localStorage.getItem('infcanvas:theme')}&load=https://omnicode.vercel.app/canvas/sobredatat.html`, "Instruções DATAT"); */
+window.dadosnotebook = function () {
+  window.omninotebook("https://omnicode.vercel.app/examples/dadosdetestejson_omninotebook.html");
+  centerlastframe();
 }
 
 window.ferramentas = function () {
