@@ -113,7 +113,7 @@ window.notedatat = function () {
 }
 
 window.dadoseditor = function () {
-  window.code("https://omnicode.vercel.app/examples/dadosdetestejson_code.js");
+  window.code("https://omnicode.vercel.app/examples/dadosdetestejson_code.js", "js");
   centerlastframe();
 }
 
