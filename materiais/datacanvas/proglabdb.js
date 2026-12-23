@@ -66,6 +66,13 @@ window.documentacao_codeblocks = function () {
   center("Documentação Visual Code Blocks");
 }
 
+window.documentacao_codeblocksnocanvas = function () {
+  if (!exist("Usando Visual Code Blocks")) {
+    omninotebook("https://omnicode.vercel.app/canvas/codeblocksnocavas.html", "Usando Visual Code Blocks");
+  }
+  center("Usando Visual Code Blocks");
+}
+
 window.noteinstruct = function () {
   if (!exist("Instruções")) {
     omninotebook("https://omnicode.vercel.app/notebook/creativecode.html", "Instruções");
@@ -1551,7 +1558,8 @@ registermenu(722, "FERRAMENTAS", [
   { label: 'DOCUMENTAÇÃO DOS VISUAL CODE BLOCKS NO NOTEBOOK', run: "documentacao_codeblocks()" },
   { label: "--" },
   { label: 'AMBIENTES DE PROGRAMAÇÃO', run: "menu()" },
-  { label: 'VISUAL CODE BLOCKS NO CANVAS', run: "datablocks()" }
+  { label: 'VISUAL CODE BLOCKS NO CANVAS', run: "datablocks()" },
+  { label: 'DOCUMENTAÇÃO DOS VISUAL CODE BLOCKS NO CANVAS', run: "documentacao_codeblocksnocanvas()" }
   
 ]);
 

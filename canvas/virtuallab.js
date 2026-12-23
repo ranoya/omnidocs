@@ -1761,6 +1761,13 @@ window.documentacao_codeblocks = function () {
   center("Documentação Visual Code Blocks");
 }
 
+window.documentacao_codeblocksnocanvas = function () {
+  if (!exist("Usando Visual Code Blocks")) {
+    omninotebook("https://omnicode.vercel.app/canvas/codeblocksnocavas.html", "Usando Visual Code Blocks");
+  }
+  center("Usando Visual Code Blocks");
+}
+
 window.dadoseditor = function () {
   window.code("https://omnicode.vercel.app/examples/dadosdetestejson_code.js", "js");
   centerlastframe();
