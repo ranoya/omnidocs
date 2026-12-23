@@ -59,6 +59,13 @@ window.datablocks = function () {
       center("Data Blocks");
 }
 
+window.documentacao_codeblocks = function () {
+  if (!exist("Documentação Visual Code Blocks")) {
+    omninotebook("https://omnicode.vercel.app/notebook/documentacao_codeblocks.html", "Documentação Visual Code Blocks");
+  }
+  center("Documentação Visual Code Blocks");
+}
+
 window.noteinstruct = function () {
   if (!exist("Instruções")) {
     omninotebook("https://omnicode.vercel.app/notebook/creativecode.html", "Instruções");
@@ -1001,7 +1008,7 @@ window.opend3 = function () {
 }
 
 window.openbibliografia = function () {
-  newidoc("https://www.ranoya.com/pt/canvasbiblioteka/?p=t&filtra=culturadedados_aula&fg=FFFFFF&bg=debe34&titulo=Cultura%20de%20dados", "Bibliografia Cultura de Dados");
+  newidoc("https://www.ranoya.com/pt/canvasbiblioteka/?&filtra=culturadedados_aula&fg=FFFFFF&bg=debe34&titulo=Cultura%20de%20dados", "Bibliografia Cultura de Dados");
   center("Bibliografia Cultura de Dados");
 }
 
@@ -1281,6 +1288,7 @@ registermenu(337, "NOTEBOOKS", [
   { label: 'AULAS DE OBSERVABLE EM VÍDEO', run: "window.openclaudio()" },
   { label: "--" },
   { label: 'NOTEBOOK DE PROGRAMAÇÃO CRIATIVA', run: "window.omninotebook()" },
+  { label: 'DOCUMENTAÇÃO DOS VISUAL CODE BLOCKS NO NOTEBOOK', run: "documentacao_codeblocks()" },
   { label: "--" },
   { label: 'BIBLIOTECAS DE PROGRAMAÇÃO', run: "window.openbibliotecasprog()" },
   { label: "--" },
@@ -1530,9 +1538,10 @@ registermenu(722, "FERRAMENTAS", [
   { label: "--" },
   { label: 'NOTEBOOK DE PROGRAMAÇÃO CRIATIVA', run: "window.omninotebook()" },
   { label: 'NOTEBOOK EM OUTRA JANELA', run: "window.omninotebookout()" },
+  { label: 'DOCUMENTAÇÃO DOS VISUAL CODE BLOCKS NO NOTEBOOK', run: "documentacao_codeblocks()" },
   { label: "--" },
   { label: 'AMBIENTES DE PROGRAMAÇÃO', run: "menu()" },
-  { label: 'VISUAL DATA BLOCKS', run: "datablocks()" }
+  { label: 'VISUAL CODE BLOCKS NO CANVAS', run: "datablocks()" }
   
 ]);
 

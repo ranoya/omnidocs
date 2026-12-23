@@ -59,6 +59,13 @@ window.datablocks = function () {
       center("Data Blocks");
 }
 
+window.documentacao_codeblocks = function () {
+  if (!exist("Documentação Visual Code Blocks")) {
+    omninotebook("https://omnicode.vercel.app/notebook/documentacao_codeblocks.html", "Documentação Visual Code Blocks");
+  }
+  center("Documentação Visual Code Blocks");
+}
+
 window.noteinstruct = function () {
   if (!exist("Instruções")) {
     omninotebook("https://omnicode.vercel.app/notebook/creativecode.html", "Instruções");
@@ -1281,6 +1288,7 @@ registermenu(337, "NOTEBOOKS", [
   { label: 'AULAS DE OBSERVABLE EM VÍDEO', run: "window.openclaudio()" },
   { label: "--" },
   { label: 'NOTEBOOK DE PROGRAMAÇÃO CRIATIVA', run: "window.omninotebook()" },
+  { label: 'DOCUMENTAÇÃO DOS VISUAL CODE BLOCKS NO NOTEBOOK', run: "documentacao_codeblocks()" },
   { label: "--" },
   { label: 'BIBLIOTECAS DE PROGRAMAÇÃO', run: "window.openbibliotecasprog()" },
   { label: "--" },
@@ -1526,9 +1534,11 @@ registermenu(722, "FERRAMENTAS", [
   { label: "TIPOS DE DADOS", run: "window.tiposdedados()" },
   { label: "--" },
   { label: 'NOTEBOOK DE PROGRAMAÇÃO CRIATIVA', run: "window.omninotebook()" },
+  { label: 'DOCUMENTAÇÃO DOS VISUAL CODE BLOCKS NO NOTEBOOK', run: "documentacao_codeblocks()" },
   { label: "--" },
-  { label: 'AMBIENTES DE PROGRAMAÇÃO', run: "menu()" },
-  { label: 'VISUAL DATA BLOCKS', run: "datablocks()" }
+  { label: 'VISUAL CODE BLOCKS NO CANVAS', run: "datablocks()" },
+  { label: "--" },
+  { label: 'AMBIENTES DE PROGRAMAÇÃO', run: "menu()" }
   
 ]);
 
