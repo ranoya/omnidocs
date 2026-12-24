@@ -1799,6 +1799,16 @@ window.exemploviz = function () {
   }, 2500);
 }
 
+window.aulastodas = function () {
+  if (!exist("Todas as Aulas Online")) {
+    newidoc("https://www.ranoya.com/pt/futuro/aulasprogramacaocanvas.html", "Todas as Aulas Online", 1530, 960, -180, 2190);
+
+  }
+
+  center("Todas as Aulas Online");
+  
+}
+
 window.aulasoutros = function () {
   if (!exist("Aulas Online")) {
 
@@ -2151,7 +2161,9 @@ registermenu(240, "RECURSOS", [
     { label: "Software e Ferramentas", run: "window.ferramentas()" },
     { label: "Recursos de IA", run: "window.recursos()" },
     { label: "Materiais de Pesquisa", run: "window.materiaisdepesquisa()" },
-    { label: "Coleção de Citações", run: "window.poepesq()" }
+    { label: "Coleção de Citações", run: "window.poepesq()" },
+    { label: "--" },
+    { label: "Todas as aulas gravadas", run: "aulastodas()"}
     
 ]);
 

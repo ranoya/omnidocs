@@ -1770,6 +1770,15 @@ let getcssv = function (v) {
     return getComputedStyle(document.documentElement).getPropertyValue(v).slice(1);
 }
 
+window.aulastodas = function () {
+  if (!exist("Todas as Aulas Online")) {
+    newidoc("https://www.ranoya.com/pt/futuro/aulasprogramacaocanvas.html", "Todas as Aulas Online", 1530, 960, -180, 2190);
+
+  }
+
+  center("Todas as Aulas Online");
+  
+}
 
 window.aulasoutros = function () {
   if (!exist("Aulas Online")) {
@@ -1865,7 +1874,8 @@ registermenu(240, "RECURSOS", [
     { label: "--" },
     { label: "Materiais e Modelos da CEP", run: "window.materiaiscep()" },
     { label: "--" },
-    { label: "Aulas de Programação Online", run: "aulasoutros()"}
+    { label: "Aulas de Programação Online", run: "aulasoutros()" },
+    { label: "Todas as Aulas gravadas", run: "aulastodas()" }
     
     
 ]);
