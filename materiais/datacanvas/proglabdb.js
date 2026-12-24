@@ -1090,6 +1090,16 @@ window.aulasoutros = function () {
   
 }
 
+window.aulastodas = function () {
+  if (!exist("Todas as Aulas Online")) {
+    newidoc("https://www.ranoya.com/pt/futuro/aulasprogramacaocanvas.html", "Todas as Aulas Online", 1120, 720);
+
+  }
+
+  center("Todas as Aulas Online");
+  
+}
+
 
 window.mpensadores = function () {
   if (!exist("Pensadores")) {
@@ -1488,6 +1498,7 @@ registermenu(651, "VÍDEOS", [
   { label: "USANDO VISUAL CODE BLOCKS", run: "window.usandovisualcodeblocks()" },
   { label: "--" },
   { label: "AULAS DE PROGRAMAÇÃO ONLINE", run: "window.aulasoutros()" },
+  { label: "Todas as aulas gravadas disponíveis online", run: "aulastodas()" },
   { label: "--" },
   { label: "PALESTRA DO THEO GRAY", run: "window.mvidthegray()" },
   { label: "MACINTOSH + MATHEMATICA", run: "window.mvidmacinfinity()" },

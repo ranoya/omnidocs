@@ -479,6 +479,16 @@ window.videosvg = function () {
 
 }
 
+window.aulastodas = function () {
+  if (!exist("Todas as Aulas Online")) {
+    newidoc("https://www.ranoya.com/pt/futuro/aulasprogramacaocanvas.html", "Todas as Aulas Online", 1120, 720);
+
+  }
+
+  center("Todas as Aulas Online");
+  
+}
+
 window.usandoacmelabs = function () {
   if (!exist("ACME Labs")) {
     newidoc("https://www.youtube.com/embed/cZkq-EmGYpI?si=V2B9w1PTzSXc8oRa", "ACME Labs", 1020, 570);
@@ -830,6 +840,7 @@ registermenu(240, "MATERIAIS", [
   { label: "--" },
   { label: "Aulas de Programação Web Gravadas (2021)", run: "aulashtml()" },
   { label: "Aula de sintaxe SVG", run: "videosvg()" },
+  { label: "Todas as aulas disponíveis online", run: "aulastodas()" },
   { label: "--" },
   { label: "Aulas online de Outros Professores", run: "aulasoutros()" },
   { label: "--" },
