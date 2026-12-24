@@ -1068,6 +1068,15 @@ window.usandoomnigraph = function () {
   center("Usando o Omnigraph");
 }
 
+window.usandovisualcodeblocks = function () {
+  if (!exist("Usando Visual Code Blocks")) {
+    newidoc("https://www.youtube.com/embed/y_cYf4PrNtU?si=HSrhdZLhVXnZpLBm", "Usando Visual Code Blocks", 1020, 570);
+
+  }
+  
+  center("Usando Visual Code Blocks");
+}
+
 window.aulasoutros = function () {
   if (!exist("Aulas Online")) {
 
@@ -1476,6 +1485,7 @@ window.mvidsvg = function () {
 registermenu(651, "VÍDEOS", [ 
   { label: "O que são os Laboratórios Virtuais", run: "usandoacmelabs()" },
   { label: "USANDO O OMNIGRAPH", run: "window.usandoomnigraph()" },
+  { label: "USANDO VISUAL CODE BLOCKS", run: "window.usandovisualcodeblocks()" },
   { label: "--" },
   { label: "AULAS DE PROGRAMAÇÃO ONLINE", run: "window.aulasoutros()" },
   { label: "--" },

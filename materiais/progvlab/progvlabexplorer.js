@@ -559,6 +559,15 @@ window.usandoomnigraph = function () {
   center("Usando o Omnigraph");
 }
 
+window.usandovisualcodeblocks = function () {
+  if (!exist("Usando Visual Code Blocks")) {
+    newidoc("https://www.youtube.com/embed/y_cYf4PrNtU?si=HSrhdZLhVXnZpLBm", "Usando Visual Code Blocks", 1020, 570);
+
+  }
+  
+  center("Usando Visual Code Blocks");
+}
+
 
 window.regex = function () {
     newidoc('https://regexr.com/', 'Regexr');
@@ -970,6 +979,7 @@ registermenu(240, "MATERIAIS", [
   
   { label: "O que são os Laboratórios Virtuais", run: "usandoacmelabs()" },
   { label: "Usando o Omnigraph (este ambiente)", run: "usandoomnigraph()" },
+  { label: "USANDO VISUAL CODE BLOCKS", run: "window.usandovisualcodeblocks()" },
   { label: "--" },
   { label: 'Livro aberto de Programação Javascript para Designers', run: "pjd()" },
   { label: "Materiais das aulas de Processing em 2020", run: "originalprocessingclass()" },
