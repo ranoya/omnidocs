@@ -103,6 +103,15 @@ window.projetonarrativas = function () {
     center("Projeto Narrativas Interativas");
 }
 
+window.bibliografiacritica = function () {
+    if (!exist("Bibliografia Crítica")) {
+        newidoc("https://www.ranoya.com/pt/canvasbiblioteka/?titulo=O design no modo crítico&p=t&bg=eceef4&fg=555555&filtra=_designcritik", "Bibliografia Crítica", 660, 810, 3630, -4080);
+    }
+
+    connect("Bibliografia Crítica", "Projeto Narrativas Interativas");
+    center("Bibliografia Crítica");
+}
+
 window.projetocritica = function () {
     /* if (!exist("Narrativas Interativas")) {
         svg("https://visse.vercel.app/assets/covers/NarrativasInterativas.svg", "Narrativas Interativas", 962, 528, 1587, -90);
@@ -114,11 +123,11 @@ window.projetocritica = function () {
         newidoc("https://www.ranoya.com/pt/critica/?nomenu=true&temptheme=cleantext", "Projeto Ciência e Crítica", 840, 810, 2640, -4080);
     }
 
-    /* if (!exist("Bibliografia Storytelling")) {
-        newidoc("https://www.ranoya.com/pt/canvasbiblioteka/?titulo=Storytelling&p=t&bg=eceef4&fg=555555&filtra=_Storytelling", "Bibliografia Storytelling", 660, 810, 3630, -90);
-    }*/
+    if (!exist("Bibliografia Crítica")) {
+        newidoc("https://www.ranoya.com/pt/canvasbiblioteka/?titulo=O design no modo crítico&p=t&bg=eceef4&fg=555555&filtra=_designcritik", "Bibliografia Crítica", 660, 810, 3630, -4080);
+    }
 
-    //connect("Bibliografia Storytelling", "Projeto Narrativas Interativas");
+    connect("Bibliografia Crítica", "Projeto Narrativas Interativas");
     //connect("Narrativas Interativas", "Projeto Narrativas Interativas");
     //connect("Narrativas Interativas", "Projetos");
     center("Projeto Ciência e Crítica");
@@ -2124,6 +2133,7 @@ registermenu(120, "BIBLIOGRAFIAS", [
     { label: "Bibliografia de Conceitos em Digital Humanities", run: "window.bibliografiaDHConceitos()" },
     { label: "Bibliografia de Aspectos Culturais nas Digital Humanities", run: "window.bibliografiaDHCultura()" },
     { label: "Bibliografia sobre Expressões das Digital Humanities", run: "window.bibliografiaDHExpressoes()" },
+    { label: "Bibliografia de Design no Modo Crítico", run: "window.bibliografiacritica()" },
     { label: "Bibliografia de Poéticas Computacinoais", run: "window.bibliografiapoetica()" },
     { label: "Bibliografia de Construcionismo e STEAM", run: "window.bibliografiaconstrucionismo()" },
     { label: "--" },
