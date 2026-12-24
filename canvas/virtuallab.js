@@ -82,6 +82,7 @@ window.escritadin = function () {
 }
 
 
+
 window.projetonarrativas = function () {
     if (!exist("Narrativas Interativas")) {
         svg("https://visse.vercel.app/assets/covers/NarrativasInterativas.svg", "Narrativas Interativas", 962, 528, 1587, -90);
@@ -100,6 +101,27 @@ window.projetonarrativas = function () {
     connect("Narrativas Interativas", "Projeto Narrativas Interativas");
     connect("Narrativas Interativas", "Projetos");
     center("Projeto Narrativas Interativas");
+}
+
+window.projetocritica = function () {
+    /* if (!exist("Narrativas Interativas")) {
+        svg("https://visse.vercel.app/assets/covers/NarrativasInterativas.svg", "Narrativas Interativas", 962, 528, 1587, -90);
+    }
+    lock("Narrativas Interativas");
+    */
+
+    if (!exist("Projeto Ciência e Crítica")) {
+        newidoc("https://www.ranoya.com/pt/critica/?nomenu=true&temptheme=cleantext", "Projeto Ciência e Crítica", 840, 810, 2640, -4080);
+    }
+
+    /* if (!exist("Bibliografia Storytelling")) {
+        newidoc("https://www.ranoya.com/pt/canvasbiblioteka/?titulo=Storytelling&p=t&bg=eceef4&fg=555555&filtra=_Storytelling", "Bibliografia Storytelling", 660, 810, 3630, -90);
+    }*/
+
+    //connect("Bibliografia Storytelling", "Projeto Narrativas Interativas");
+    //connect("Narrativas Interativas", "Projeto Narrativas Interativas");
+    //connect("Narrativas Interativas", "Projetos");
+    center("Projeto Ciência e Crítica");
 }
 
 window.bibliografianarrativa = function () {
@@ -2076,6 +2098,7 @@ registermenu(30, "PROJETOS", [
     { label: "ART/ANC/ODE", run: "window.arte()" },
     { label: "Futuro do Design", run: "window.projetofuturo()" },
     { label: "A Escrita Dinâmica", run: "window.escritadin()" },
+    { label: "Ciência e Crítica", run: "window.projetocritica()"},
     { label: "--" },
     { label: "Relatórios", run: "window.relatorios()" }
 
