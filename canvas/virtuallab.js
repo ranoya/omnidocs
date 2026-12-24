@@ -108,7 +108,7 @@ window.bibliografiacritica = function () {
         newidoc("https://www.ranoya.com/pt/canvasbiblioteka/?titulo=O design no modo crítico&p=t&bg=eceef4&fg=555555&filtra=_designcritik", "Bibliografia Crítica", 660, 810, 3630, -4080);
     }
 
-    connect("Bibliografia Crítica", "Projeto Narrativas Interativas");
+    connect("Bibliografia Crítica", "Projeto Ciência e Crítica");
     center("Bibliografia Crítica");
 }
 
@@ -127,7 +127,7 @@ window.projetocritica = function () {
         newidoc("https://www.ranoya.com/pt/canvasbiblioteka/?titulo=O design no modo crítico&p=t&bg=eceef4&fg=555555&filtra=_designcritik", "Bibliografia Crítica", 660, 810, 3630, -4080);
     }
 
-    connect("Bibliografia Crítica", "Projeto Narrativas Interativas");
+    connect("Bibliografia Crítica", "Projeto Ciência e Crítica");
     //connect("Narrativas Interativas", "Projeto Narrativas Interativas");
     //connect("Narrativas Interativas", "Projetos");
     center("Projeto Ciência e Crítica");
