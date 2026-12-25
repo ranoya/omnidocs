@@ -113,11 +113,11 @@ window.bibliografiacritica = function () {
 }
 
 window.projetocritica = function () {
-    /* if (!exist("Narrativas Interativas")) {
-        svg("https://visse.vercel.app/assets/covers/NarrativasInterativas.svg", "Narrativas Interativas", 962, 528, 1587, -90);
+    if (!exist("Ciência e Crítica")) {
+        svg("<iframe style='width: 100%; height: 100%;' frameborder='0' src='https://omnidocs.vercel.app/docs/webdesignv2/variablecover.html?art=sinais&fcolor=ffffff22&bgcolor=d36325&imgtype=s&cover=https://omnifolio.vercel.app/slides/critikcover'></iframe>", "Ciência e Crítica", 962, 528, 1587, -4080);
     }
-    lock("Narrativas Interativas");
-    */
+    lock("Ciência e Crítica");
+    
 
     if (!exist("Projeto Ciência e Crítica")) {
         newidoc("https://www.ranoya.com/pt/critica/?nomenu=true&temptheme=cleantext", "Projeto Ciência e Crítica", 840, 810, 2640, -4080);
@@ -128,8 +128,8 @@ window.projetocritica = function () {
     }
 
     connect("Bibliografia Crítica", "Projeto Ciência e Crítica");
-    //connect("Narrativas Interativas", "Projeto Narrativas Interativas");
-    //connect("Narrativas Interativas", "Projetos");
+    connect("Ciência e Crítica", "Projeto Ciência e Crítica");
+    connect("Ciência e Crítica", "Projetos");
     center("Projeto Ciência e Crítica");
 }
 
